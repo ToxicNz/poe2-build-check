@@ -2,7 +2,7 @@
 
 Follows a build guide with you while you play Path of Exile 2, on Windows. Pick a guide, and it checks your gear, tells you which skill points to take, covers the campaign act by act and makes a loot filter.
 
-## [Download version 1.33.2](https://github.com/ToxicNz/poe2-build-check/raw/main/public/PoE2-Build-Check-1.33.2.zip)
+## [Download version 1.33.3](https://github.com/ToxicNz/poe2-build-check/raw/main/public/PoE2-Build-Check-1.33.3.zip)
 
 1. Right-click the zip and choose **Extract All**.
 2. Open the folder and run **PoE2-Build-Check.exe**. Windows may warn you because it isn't signed: **More info**, then **Run anyway**, if you trust where you got it.
