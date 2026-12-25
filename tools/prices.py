@@ -92,7 +92,7 @@ def main(out):
         if i > 1 and os.path.exists(path) and datetime.datetime.now(datetime.timezone.utc).hour % 6:
             good += 1; continue
         rows, divine = league(name)
-        if len(rows) < int(os.environ.get("PRICES_MIN", "150")) or not divine:
+        if len(rows) < int(os.environ.get("PRICES_MIN", "150" if i < 2 else "30")) or not divine:
             print(f"{name}: only {len(rows)} prices, keeping the old file"); continue
         with open(path, "w", encoding="utf-8", newline="\n") as f:
             f.write(f"PRICES 1\t{name}\t{now}\t{divine:.4g}\n" + "".join("\t".join(map(str, r)) + "\n" for r in rows))
