@@ -1,0 +1,23 @@
+# Once an hour: collect prices and put them on the "prices" branch, replacing the last lot. Nothing else on the page changes.
+name: prices
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: prices
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir out
+          git fetch -q origin prices && git archive FETCH_HEAD | tar -x -C out || true
+          python3 tools/prices.py out
+          cd out && git init -q -b prices && git add -A
+          git -c user.name=prices -c user.email=prices@users.noreply.github.com commit -qm "prices"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" prices
