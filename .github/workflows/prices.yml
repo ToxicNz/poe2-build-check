@@ -11,13 +11,14 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - run: |
           mkdir out
           git fetch -q origin prices && git archive FETCH_HEAD | tar -x -C out || true
           python3 tools/prices.py out
+          python3 tools/board.py out || echo "no currency board this hour"
           cd out && git init -q -b prices && git add -A
           git -c user.name=prices -c user.email=prices@users.noreply.github.com commit -qm "prices"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" prices
