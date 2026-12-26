@@ -1,3 +1,3 @@
-version=3.2.1.0
-file=PoE2-Build-Check-Test-3.2.1.zip
-sha256=527a4b6263bdf2fe7332a13071fd6adb0e680e527dfef0a2a7c10f5a77ad7421
+version=3.2.2.0
+file=PoE2-Build-Check-Test-3.2.2.zip
+sha256=3bf9b59be12e585cc42fbee221ff442a70f4999859388aba23fdfce36b436364
