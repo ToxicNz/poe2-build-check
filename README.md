@@ -12,5 +12,5 @@ That one file is the whole program. After that it tells you when there's a patch
 
 It never presses keys or changes the game. It reads the items you copy with Ctrl+C, the game's log file, and the XP bar when you press a hotkey.
 
-A fan-made tool, not made by or connected with Grinding Gear Games. Licences are in the download. The `dev` folder is for testing.
+A fan-made tool, not made by or connected with Grinding Gear Games. Licences are in the download. Helping to test? Use the [test version](test/README.md).
 
