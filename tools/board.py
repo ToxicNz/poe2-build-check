@@ -89,14 +89,23 @@ def hour(markets, league, rate):
             if set(m["market_pair"]) == {EX, x} and vol(m, x) and vol(m, EX): rate[x] = vol(m, EX) / vol(m, x)
     rate[EX] = 1.0; o = {}
     def add(k, n, v):
-        a = o.setdefault(k, [0, 0.0]); a[0] += n; a[1] += v
+        o.setdefault(k, []).append((v / n, n))
     for m in ms:
         a, b = m["market_pair"]; va, vb = vol(m, a), vol(m, b)
         if not va or not vb: continue
         if b in rate and a != EX: add(a, va, vb * rate[b])
         if a in rate and b != EX: add(b, vb, va * rate[a])
         if a == EX or b == EX: add(EX, va if a == EX else vb, float(va if a == EX else vb))
-    return o
+    return {k: [sum(n for _, n in p), sum(n for _, n in p) * middle(p)] for k, p in o.items()}
+
+
+def middle(ps):
+    """the price half of what was traded went under. One silly trade can't move it the way it moves an average"""
+    ps = sorted(ps); half = sum(n for _, n in ps) / 2
+    for v, n in ps:
+        half -= n
+        if half <= 0: return v
+    return ps[-1][0]
 
 
 def board(hist, now):
@@ -104,17 +113,17 @@ def board(hist, now):
     rows = []; first = now - DAYS * 86400
     for mid, hs in hist.items():
         hs = {int(k): v for k, v in hs.items()}; day = [v for t, v in hs.items() if t > now - 86400]
-        n = val = 0.0
+        near, val = [], 0.0
         for t in sorted(hs, reverse=True):  # the newest trades, going back until there's enough to trust
             if t <= now - 3 * 86400: break
-            n += hs[t][0]; val += hs[t][1]
-            if val >= 300 and t <= now - 2 * HOUR: break
-        if n <= 0: continue
-        pts = [[0.0, 0.0] for _ in range(28)]
+            if hs[t][0] > 0: near.append((hs[t][1] / hs[t][0], hs[t][0])); val += hs[t][1]
+            if val >= 3000 and t <= now - 3 * HOUR: break
+        if not near: continue
+        price = middle(near); pts = [[] for _ in range(28)]
         for t, v in hs.items():
             i = (t - 1 - first) // SPAN
-            if 0 <= i < 28: pts[i][0] += v[0]; pts[i][1] += v[1]
-        rows.append((mid, val / n, sum(v[1] for v in day), [p[1] / p[0] if p[0] else None for p in pts]))
+            if 0 <= i < 28 and v[0] > 0: pts[i].append((v[1] / v[0], v[0]))
+        rows.append((mid, price, sum(v[1] for v in day), [middle(p) if p else None for p in pts]))
     return rows
 
 
@@ -136,7 +145,7 @@ def main(out):
                 st["hist"].setdefault(l, {}).setdefault(k, {})[str(t + HOUR)] = [v[0], float(f"{v[1]:.6g}")]
         n = d.get("next_change_id") or 0
         t = n if n > t else t + HOUR
-    st["next"] = t; print(f"read {done} hours, up to {datetime.datetime.utcfromtimestamp(t)}")
+    st["next"] = t; print(f"read {done} hours, up to {datetime.datetime.fromtimestamp(t, datetime.timezone.utc)}")
     if not st["league"]: raise SystemExit("no league found")
     want = [st["league"], "HC " + st["league"], "Standard", "Hardcore"]  # the program knows these as 0 to 3
     for l in list(st["hist"]):
@@ -153,7 +162,7 @@ def main(out):
     with gzip.open(hp, "wt", encoding="utf-8", compresslevel=9) as f: json.dump(st, f, separators=(",", ":"))
     names, fresh = items(out); seen = {k for l in st["hist"].values() for k in l}
     if NOW - names["at"] > 86400 or any(k not in names["items"] for k in seen) and NOW - names["at"] > 3 * HOUR: names = fresh(seen)
-    made = datetime.datetime.utcfromtimestamp(t).strftime("%Y-%m-%dT%H:%M:%SZ")
+    made = datetime.datetime.fromtimestamp(t, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for i, l in enumerate(want):
         rows = board(st["hist"].get(l, {}), t); r = {k: v for k, v, _, _ in rows}
         if DIV not in r or len(rows) < 20: print(f"{l}: too quiet for a board"); continue

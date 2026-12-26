@@ -78,6 +78,10 @@ def league(name):
 
 
 def main(out):
+    try:  # the job is started more often than once an hour, because GitHub skips many of its turns. poe.ninja is still only asked once an hour
+        with open(os.path.join(out, "0.txt"), encoding="utf-8") as f: last = datetime.datetime.strptime(f.readline().split("\t")[2], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+        if (datetime.datetime.now(datetime.timezone.utc) - last).total_seconds() < 50 * 60: print("prices are less than an hour old"); return
+    except (OSError, ValueError, IndexError): pass
     ls = get("leagues") or []
     if not ls:
         raise SystemExit("no leagues")

@@ -1,8 +1,8 @@
-# Once an hour: collect prices and put them on the "prices" branch, replacing the last lot. Nothing else on the page changes.
+# GitHub skips many turns, so it is offered four an hour. Each part only fetches what is new: collect prices and put them on the "prices" branch, replacing the last lot. Nothing else on the page changes.
 name: prices
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
