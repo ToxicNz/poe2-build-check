@@ -1,0 +1,52 @@
+PRICES 1	Standard	2026-12-25T21:23:02Z	24.75
+C	Orb of Alchemy	1	5	251
+C	Exalted Orb	1	379.5	1
+C	Orb of Annulment	1	0.1667	-67
+C	Artificer's Orb	1.74	7.83	596
+C	Chaos Orb	4.3	78.83	565
+C	Divine Orb	24.75	379.5	-2
+C	Perfect Jeweller's Orb	40	46.67	100
+C	Arcanist's Etcher	0.25	1	-75
+C	Orb of Augmentation	0.01667	0.5	-57
+C	Glassblower's Bauble	2	5	100
+C	Orb of Chance	5	7.5	92
+C	Greater Regal Orb	15	2.5	150
+C	Lesser Jeweller's Orb	0.1515	0.8333	-68
+C	Regal Orb	0.2545	4.67	2
+C	Armourer's Scrap	1.94	26.5	565
+C	Gemcutter's Prism	1.6	2.67	60
+C	Greater Exalted Orb	20	3.33	0
+C	Greater Jeweller's Orb	8.2	13.67	189
+C	Orb of Transmutation	0.03571	0.3333	-29
+C	Vaal Orb	1.65	4.13	-93
+C	Blacksmith's Whetstone	1	1.67	90
+C	Ancient Collarbone	24.75	4.13	0
+C	Preserved Jawbone	6	2	44
+C	Gnawed Jawbone	3	0.5	50
+C	Preserved Collarbone	6	2	-66
+C	Preserved Rib	3	1	-40
+C	Uncut Skill Gem (Level 14)	1	0.1667	0
+C	Uncut Skill Gem (Level 15)	0.1667	0.1667	-83
+C	Uncut Skill Gem (Level 16)	0.5	0.3333	-50
+C	Uncut Skill Gem (Level 17)	1	2.17	0
+C	Uncut Skill Gem (Level 18)	2.6	2.17	160
+C	Uncut Support Gem (Level 4)	1	0.3333	100
+C	Uncut Support Gem (Level 5)	1.79	4.17	79
+C	Bhatair's Vengeance	12.9	2.15	0
+C	Uruk's Smelting	10	1.67	0
+C	Vilenta's Propulsion	5	0.8333	67
+C	Greater Essence of the Infinite	1	0.1667	0
+C	Perfect Essence of Enhancement	2	1	0
+C	Soul Core of Citaqualotl	52	8.67	5100
+C	Soul Core of Tacati	12.5	8.33	-38
+C	Soul Core of Opiloti	5	0.8333	400
+C	Snake Idol	5	1.67	0
+C	Countess Seske's Rune of Archery	12	2	0
+C	Greater Robust Rune	2	0.3333	100
+C	Greater Iron Rune	5	0.8333	-29
+C	Lesser Iron Rune	12	2	129
+C	The Greatwolf's Rune of Claws	10	1.67	-33
+C	Omen of Dextral Necromancy	24.75	4.13	0
+C	Omen of Putrefaction	15	2.5	400
+C	Diluted Liquid Ire	1	0.1667	-90
+C	Medved's Crest of the Circle	3.5	1.17	250

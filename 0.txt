@@ -1,0 +1,1539 @@
+PRICES 1	Conquerors of Wraeclast	2026-12-26T14:56:31Z	344.2
+C	Orb of Alchemy	1.324	1.762e+05	4
+C	Exalted Orb	0.9999	5.18e+06	-14
+C	Ancient Infuser	29.05	2.421e+04	56
+C	Chaos Orb	14.02	1.125e+08	-15
+C	Divine Orb	344.2	1.125e+08	18
+C	Orb of Annulment	130.2	7.388e+06	40
+C	Architect's Orb	537	9.762e+05	202
+C	Artificer's Orb	0.9896	1.428e+04	-23
+C	Artificer's Shard	0.529	24.16	30
+C	Orb of Augmentation	0.2537	1.764e+04	-2
+C	Glassblower's Bauble	2.221	2.67e+04	-28
+C	Orb of Chance	13.29	2.763e+05	26
+C	Chance Shard	1.249	368.3	23
+C	Core Destabiliser	229.7	4.11e+05	171
+C	Crystallised Corruption	134.2	2.519e+05	-22
+C	Arcanist's Etcher	1.815	2.582e+04	11
+C	Fracturing Orb	905.2	3.12e+06	88
+C	Greater Regal Orb	2.51	2.548e+04	-14
+C	Kopec's Orb of Sacrifice	29.22	3662	25
+C	Lesser Jeweller's Orb	0.04272	147.8	-50
+C	Perfect Chaos Orb	881.2	6.592e+06	58
+C	Perfect Exalted Orb	719.4	6.809e+06	17
+C	Perfect Jeweller's Orb	148.4	2.329e+06	-31
+C	Perfect Regal Orb	22.05	1.434e+05	-32
+C	Regal Orb	0.9593	4.64e+04	-5
+C	Armourer's Scrap	2.371	3.045e+05	-7
+C	Vaal Arcanist's Infuser	0.4523	114.1	29
+C	Vaal Armourer's Infuser	30.28	1.317e+05	-48
+C	Vaal Blacksmith's Infuser	368.3	9.087e+05	75
+C	Vaal Cultivation Orb	298.2	6.32e+05	7
+C	Vaal Siphoner	0.128	14.33	-17
+C	Cryptic Key	91.56	2.118e+05	50
+C	Hinekora's Lock	1.36e+05	1.888e+07	13
+C	Gemcutter's Prism	3.36	1.481e+05	1
+C	Greater Chaos Orb	40.86	1.428e+06	1
+C	Greater Exalted Orb	5.59	2.118e+05	-52
+C	Greater Jeweller's Orb	1.841	1.292e+04	-41
+C	Greater Orb of Augmentation	0.4533	1.646e+04	-29
+C	Greater Orb of Transmutation	0.2589	4471	-65
+C	Kamasa's Orb of Sacrifice	166.1	3.308e+04	86
+C	Mirror of Kalandra	6.998e+05	3.486e+07	55
+C	Orb of Extraction	805.4	5.084e+05	126
+C	Perfect Orb of Augmentation	72.83	3.364e+06	7
+C	Perfect Orb of Transmutation	20.78	2.929e+05	-19
+C	Regal Shard	0.1259	2.833	-45
+C	Transmutation Shard	0.4998	1.333	-68
+C	Orb of Transmutation	0.2614	1.045e+04	4
+C	Vaal Catalysing Infuser	660.9	5.824e+05	29
+C	Vaal Orb	5.249	6.929e+05	2
+C	Blacksmith's Whetstone	1.676	9.221e+04	-5
+C	Scroll of Wisdom	0.01779	1862	5
+C	Yaomac's Orb of Sacrifice	4.629	199.8	154
+C	Yugul's Orb of Sacrifice	11.75	561	304
+C	An Audience with the King	211.6	8.801e+05	-32
+C	Azmeri Reliquary Key	6.192e+04	2.58e+05	22
+C	Breachlord Sac	1831	1.909e+06	6
+C	Call of the Shadows	8.464	1.007e+05	-9
+C	Ancient Crisis Fragment	894.9	2.435e+06	27
+C	Cowardly Fate	64.02	6.478e+04	-22
+C	Deadly Fate	64.64	6.433e+04	-24
+C	Faded Crisis Fragment	874.3	2.366e+06	79
+C	Kulemak's Invitation	1077	2.193e+06	62
+C	Olroth's Reliquary Key	612.7	3260	313
+C	Origin Cradle	223.4	3.201e+05	13
+C	Raven's Reflection	1167	2.279e+06	10
+C	Sevira's Second Signet	1022	1.32e+06	40
+C	Sevira's Third Signet	781.3	1.046e+06	6
+C	Simulacrum	3404	2.563e+06	12
+C	Tangmazu's Reliquary Key	2.306e+04	2.845e+05	90
+C	The Trialmaster's Reliquary Key	4027	2.885e+04	50
+C	The Triskelion Reforged	47.57	1.065e+04	125
+C	Twilight Reliquary Key	10.98	2.409e+04	-3
+C	Zarokh's Reliquary Key: Against the Darkness	1.585e+04	8.457e+04	143
+C	Head of the King	767.6	2.551e+06	60
+C	Origin Core	660.9	5.865e+05	-35
+C	Origin Spark	332.9	4.313e+05	-39
+C	Ritualistic Reliquary Key	190.7	6165	-46
+C	Sevira's First Signet	605.8	8.433e+05	138
+C	Shattered Triskelion	33.79	2.395e+04	150
+C	Simulacrum Splinter	10.88	6.419e+05	37
+C	The Arbiter's Reliquary Key	3862	1.346e+05	27
+C	Victorious Fate	77.65	7.493e+04	-25
+C	Weathered Crisis Fragment	877.7	2.412e+06	10
+C	Xesht's Reliquary Key	1800	1.56e+04	22
+C	Altered Collarbone	126.1	5.535e+04	-15
+C	Amanamu's Gaze	2633	3.986e+05	16
+C	Ancient Collarbone	822.6	1.395e+06	38
+C	Ancient Jawbone	2027	6.337e+06	36
+C	Ancient Rib	654	1.329e+06	15
+C	Gnawed Jawbone	4.099	1900	-36
+C	Kurgal's Gaze	233.7	7359	-41
+C	Preserved Cranium	62.99	1.551e+05	78
+C	Preserved Jawbone	3.037	2.585e+04	-38
+C	Tecrod's Gaze	7965	1.515e+06	54
+C	Gnawed Collarbone	7.38	3105	-38
+C	Gnawed Rib	3.8	1497	-47
+C	Preserved Collarbone	45.12	5.039e+05	-26
+C	Preserved Rib	5.232	4.912e+04	-58
+C	Ulaman's Gaze	2654	1.034e+05	102
+C	Uncut Skill Gem (Level 12)	0.5955	81.64	3
+C	Uncut Skill Gem (Level 14)	0.421	385.5	-31
+C	Uncut Skill Gem (Level 15)	0.9545	332.9	-11
+C	Uncut Skill Gem (Level 17)	0.244	316.1	-63
+C	Uncut Skill Gem (Level 19)	9.916	2.262e+04	-46
+C	Uncut Skill Gem (Level 5)	3.273	609.2	15
+C	Uncut Skill Gem (Level 6)	0.4537	37.48	-45
+C	Uncut Skill Gem (Level 7)	11.23	2822	51
+C	Uncut Skill Gem (Level 8)	4.499	581.7	-8
+C	Uncut Skill Gem (Level 9)	1.222	200	3
+C	Uncut Spirit Gem (Level 12)	4.01	1101	24
+C	Uncut Spirit Gem (Level 15)	70.7	1.302e+04	53
+C	Uncut Spirit Gem (Level 18)	7.979	1.255e+04	6
+C	Uncut Spirit Gem (Level 19)	47.22	6.97e+04	37
+C	Uncut Spirit Gem (Level 4)	34.97	2730	66
+C	Uncut Spirit Gem (Level 5)	7.596	588.6	40
+C	Uncut Spirit Gem (Level 6)	3.179	347.6	5
+C	Uncut Skill Gem (Level 10)	1.394	175.5	70
+C	Uncut Skill Gem (Level 11)	1.637	447.5	-37
+C	Uncut Skill Gem (Level 13)	0.3528	137.2	-54
+C	Uncut Skill Gem (Level 16)	0.9152	660.9	-28
+C	Uncut Skill Gem (Level 18)	0.1609	612.7	-58
+C	Uncut Skill Gem (Level 1)	11.72	2485	274
+C	Uncut Skill Gem (Level 20)	1077	2.113e+06	30
+C	Uncut Skill Gem (Level 2)	1.626	130.7	9
+C	Uncut Skill Gem (Level 3)	0.8323	84.5	-36
+C	Uncut Skill Gem (Level 4)	0.5459	29.66	-45
+C	Uncut Spirit Gem (Level 10)	5.462	953.4	-17
+C	Uncut Spirit Gem (Level 11)	9.865	640.2	17
+C	Uncut Spirit Gem (Level 13)	5.376	1397	4
+C	Uncut Spirit Gem (Level 14)	50.36	2.88e+04	1
+C	Uncut Spirit Gem (Level 16)	61.58	1.329e+04	17
+C	Uncut Spirit Gem (Level 17)	9.2	5776	-2
+C	Uncut Spirit Gem (Level 20)	1074	6.574e+05	34
+C	Uncut Spirit Gem (Level 7)	13.61	857.1	34
+C	Uncut Spirit Gem (Level 8)	402.7	2.083e+04	34
+C	Uncut Spirit Gem (Level 9)	132.2	4671	81
+C	Uncut Support Gem (Level 1)	0.1927	131.3	-52
+C	Uncut Support Gem (Level 2)	0.6478	392.4	-53
+C	Uncut Support Gem (Level 3)	3.724	1866	-37
+C	Uncut Support Gem (Level 4)	4.97	3322	-21
+C	Uncut Support Gem (Level 5)	5.48	1.005e+05	-8
+C	Ahn's Citadel	23.57	2372	-37
+C	Ailith's Chimes	9.927	1212	100
+C	Amanamu's Tithe	791.7	1.527e+05	948
+C	Arbiter's Ignition	102.6	1.347e+04	-68
+C	Arbiter's Reach	62.51	1845	45
+C	Arjun's Medal	0.7297	8.997	-16
+C	Atziri's Allure	37.14	946.5	-21
+C	Atziri's Impatience	7.459	378.6	-26
+C	Breachlord's Amalgam	122	5996	-89
+C	Breachlord's Rift	867.4	2.799e+04	-40
+C	Arakaali's Lust	2.197	122.6	-34
+C	Atalui's Bloodletting	1.068e+04	7.25e+06	-9
+C	Bhatair's Vengeance	2.471	167.7	28
+C	Daresso's Passion	5.115	2182	-45
+C	Darktongue's Reproach	7.576	92.14	-16
+C	Dominus' Grasp	25.36	7566	-44
+C	Esh's Prowess	180.1	1.975e+04	-46
+C	Garukhan's Resolve	174.7	4805	-43
+C	Guatelitzi's Ablation	0.8946	2.833	-36
+C	Innocence's Ambition	0.972	5.834	-82
+C	Ixchel's Torment	81.71	3050	49
+C	Kalisa's Crescendo	26.11	2678	-37
+C	Kulemak's Dominion	0.9999	0.9999	5
+C	Kurgal's Leash	1.553	36.49	-57
+C	Medved's Felling	1470	5.879e+05	-9
+C	Morgana's Tempest	4.936	416.5	-41
+C	Ngamahu's Fire	2.47	6.998	-29
+C	Oisín's Oath	4.561	557.6	-18
+C	Olroth's Hubris	15.27	101.8	79
+C	Paquate's Pact	5.803	440.6	38
+C	Prototype Seventeen	24.91	547.3	280
+C	Rakiata's Flow	8216	2.301e+06	-7
+C	Ratha's Assault	2.298	68.15	-25
+C	Rigwald's Ferocity	2.54e+04	4.457e+06	132
+C	Romira's Requital	4.282	1676	-33
+C	Seraph's Heart	6378	3.358e+05	-72
+C	Sevira's Devotion	319.1	4.616e+04	-80
+C	Sevira's Malice	10.93	131.1	32
+C	Sione's Temper	84.09	2.409e+04	29
+C	Solerai's Spite	38.69	212.7	37
+C	Tangmazu's Thurible	18.09	523.2	-35
+C	Tasalio's Rhythm	4.719	173.8	1
+C	Tul's Avalanche	3.285	7.665	23
+C	Uhtred's Exodus	1.676e+04	6.898e+05	59
+C	Uhtred's Rite	71.52	1.867e+04	109
+C	Varashta's Blessing	0.8571	2	-14
+C	Vilenta's Propulsion	2.688	485.3	-44
+C	Vruun's Aftermath	0.9565	3.666	56
+C	Xibaqua's Rending	18.44	1077	110
+C	Xoph's Pyre	1.35e+04	1.742e+06	104
+C	Zarokh's Revolt	12.78	157.6	25
+C	Zerphi's Infamy	1067	3.865e+05	-55
+C	Cirel's Cultivation	0.9999	1.166	17
+C	Dialla's Desire	4.089e+04	7.02e+06	101
+C	Atziri's Communion	6.12e+04	1.297e+07	27
+C	Uul-Netol's Embrace	5.604e+04	6.201e+06	-2
+C	Doedre's Undoing	78.58	2.879e+04	-34
+C	Einhar's Beastrite	3.068	82.33	-56
+C	Eonyr's Thunder	9.947	406.2	-11
+C	Esh's Radiance	5294	7.734e+05	0
+C	Greatwolf's Bane	143.9	7607	-6
+C	Hayoxi's Fulmination	53.8	1480	-7
+C	Helbrym's Hide	0.9517	39.65	7
+C	Her Declaration	3.14e+04	3.171e+06	61
+C	Hyrri's Draw	2158	2.75e+05	117
+C	Kaom's Madness	63.99	1.278e+04	-17
+C	Khatal's Rejuvenation	1.264e+04	4.58e+06	68
+C	Lundara's Gale	1318	1.952e+05	196
+C	Meginord's Pride	37.24	1497	-39
+C	Mórrigan's Insight	450.9	6.275e+04	43
+C	Olroth's Conviction	5.862	21.5	-33
+C	Silas' Hunger	5.029e+04	3.587e+06	69
+C	Sin's Lament	1.735	25.16	-87
+C	Styrn's Ferocity	48.39	1718	-16
+C	Styrn's Mountain	5.49	141.8	-34
+C	Tacati's Ire	2.084	103.2	-35
+C	Tawhoa's Tending	0.9331	2.333	40
+C	Tecrod's Revenge	49.63	5321	-24
+C	Trickster's Shard	50.87	1773	-11
+C	Tul's Stillness	1.307e+04	1.788e+06	129
+C	Uhtred's Augury	9293	1.552e+06	101
+C	Uhtred's Constellation	78.2	2.149e+04	62
+C	Uhtred's Omen	4574	1.174e+06	174
+C	Uruk's Smelting	12.74	7548	-55
+C	Viridi's Lead	3.879	38.17	110
+C	Vorana's Siege	1.278e+04	1.083e+07	41
+C	Vruun's Inevitability	0.9359	7.331	32
+C	Zarokh's Refrain	15.23	519.7	-20
+C	Bloodbound Essence	101.8	2051	-81
+C	Essence of Delirium	17.09	2902	173
+C	Essence of Electricity	1.376	15.83	-6
+C	Essence of Enhancement	2.741	77.65	-37
+C	Essence of Flames	1.677	8.667	40
+C	Essence of Insulation	2.176	59.48	-55
+C	Essence of Ruin	5.018	86.98	-77
+C	Essence of Sorcery	4.451	74.14	6
+C	Essence of the Breach	44.26	4.698e+04	-15
+C	Essence of the Infinite	2.72	11.33	7
+C	Greater Essence of Alacrity	0.6932	27.49	-3
+C	Greater Essence of Command	2.069	870.8	-5
+C	Greater Essence of Enhancement	0.4075	409.6	-60
+C	Greater Essence of Flames	0.3855	30.33	-19
+C	Greater Essence of Grounding	1.032	650.5	-68
+C	Greater Essence of Ice	0.3317	22.66	-57
+C	Greater Essence of Insulation	1.22	833	-64
+C	Greater Essence of Opulence	31.28	7.535e+04	-21
+C	Greater Essence of Ruin	4.282	2516	-46
+C	Greater Essence of Sorcery	0.7676	258.5	-16
+C	Greater Essence of the Body	0.2881	162.3	-68
+C	Lesser Essence of Alacrity	9.348	4.674	-33
+C	Lesser Essence of Command	1.226	6.333	-25
+C	Lesser Essence of Ice	0.7999	1.333	-16
+C	Lesser Essence of Opulence	12.17	95.31	162
+C	Perfect Essence of Abrasion	3.214	1866	-25
+C	Perfect Essence of Alacrity	2.532	73	-47
+C	Perfect Essence of Battle	32.61	7.352e+04	-43
+C	Perfect Essence of Command	6.891	2155	55
+C	Perfect Essence of Electricity	3.354	1270	64
+C	Perfect Essence of Enhancement	15.11	2.743e+04	47
+C	Perfect Essence of Haste	22.48	1.193e+04	83
+C	Perfect Essence of Opulence	10.68	4368	188
+C	Perfect Essence of Ruin	1.962	42.82	4
+C	Perfect Essence of Thawing	0.9087	76.31	6
+C	Perfect Essence of the Body	0.8099	83.16	8
+C	Perfect Essence of the Infinite	3.175	2595	122
+C	Essence of Battle	0.4998	0.8333	-63
+C	Essence of Abrasion	28.38	1780	0
+C	Essence of Alacrity	0.9641	4.499	-46
+C	Essence of Command	5.445	59	47
+C	Essence of Grounding	2.351	80.34	-43
+C	Essence of Haste	7.658	255.3	20
+C	Essence of Horror	286	2.063e+05	297
+C	Essence of Hysteria	206.1	1.316e+05	-18
+C	Essence of Ice	1.5	7.5	-68
+C	Essence of Insanity	36.73	9238	44
+C	Essence of Opulence	68.39	2144	36
+C	Essence of Seeking	4.275	20.66	39
+C	Essence of Thawing	5.28	144.3	28
+C	Essence of the Abyss	13.82	2.002e+04	28
+C	Essence of the Body	9.758	822.6	15
+C	Essence of the Mind	0.6998	1.166	48
+C	Essence of the Sanguar	31.78	74.14	-59
+C	Lesser Essence of the Mind	0.3333	0.3333	-56
+C	Greater Essence of Abrasion	2.369	3779	-44
+C	Greater Essence of Battle	0.1465	4.833	-16
+C	Greater Essence of Electricity	0.5036	47.5	-21
+C	Greater Essence of Haste	16.49	1.975e+04	3
+C	Greater Essence of Seeking	1.002	247.1	-18
+C	Greater Essence of Thawing	1.106	667.7	-64
+C	Greater Essence of the Infinite	0.7979	66.5	-34
+C	Greater Essence of the Mind	0.1119	7.5	-44
+C	Lesser Essence of Abrasion	11.75	691.8	5
+C	Lesser Essence of Battle	0.9999	0.3333	85
+C	Lesser Essence of Electricity	0.75	2.5	-45
+C	Lesser Essence of Enhancement	0.9304	11.17	10
+C	Lesser Essence of Flames	0.8571	0.9999	-7
+C	Lesser Essence of Grounding	1.776	17.17	-2
+C	Lesser Essence of Haste	2.94	32.83	-64
+C	Lesser Essence of Insulation	0.9514	19.66	76
+C	Lesser Essence of Ruin	6.333	3.166	533
+C	Lesser Essence of Seeking	14.02	7.011	0
+C	Lesser Essence of Sorcery	0.9331	4.667	-6
+C	Lesser Essence of Thawing	0.9999	8.498	-20
+C	Lesser Essence of the Body	2.128	151.8	15
+C	Lesser Essence of the Infinite	0.9331	2.333	-23
+C	Perfect Essence of Flames	3.473	1270	85
+C	Perfect Essence of Grounding	7.624	4537	146
+C	Perfect Essence of Ice	2.579	826.1	2
+C	Perfect Essence of Insulation	0.5394	66.98	-27
+C	Perfect Essence of Seeking	2.711	488.8	14
+C	Perfect Essence of Sorcery	1.235	172.5	-45
+C	Perfect Essence of the Mind	3.435	2657	-17
+C	Atmohua's Soul Core of Retreat	8.237	767.6	70
+C	Atziri's Soul Core of Alacrity	58.48	3198	83
+C	Atziri's Soul Core of Vitality	368.3	3.212e+04	286
+C	Atziri's Soul Core of Devotion	140.3	1.151e+04	156
+C	Atziri's Soul Core of Inoculation	36.49	1356	-9
+C	Cholotl's Soul Core of War	4.385	340	24
+C	Citaqualotl's Soul Core of Foulness	10.61	863.9	-13
+C	Citaqualotl's Thesis	416.5	3328	-35
+C	Guatelitzi's Soul Core of Endurance	17.21	468.1	-8
+C	Jiquani's Soul Core of Abundance	56.04	2289	-45
+C	Jiquani's Soul Core of Automation	12.21	213.6	201
+C	Jiquani's Soul Core of Malediction	581.7	4.908e+04	172
+C	Jiquani's Soul Core of Munitions	17.78	457.8	-54
+C	Jiquani's Soul Core of Quaking	2599	2.993e+05	234
+C	Jiquani's Soul Core of Rallying	44.09	1329	82
+C	Quipolatl's Soul Core of Flow	226.7	5.06e+04	388
+C	Soul Core of Azcapa	495.6	1.832e+05	23
+C	Soul Core of Citaqualotl	57.27	7.307e+04	16
+C	Soul Core of Jiquani	267.1	1.905e+05	93
+C	Soul Core of Opiloti	22.75	1.726e+04	55
+C	Soul Core of Puhuarte	28.34	9648	-27
+C	Soul Core of Tacati	91.56	2.162e+05	6
+C	Soul Core of Ticaba	36.11	1.099e+04	95
+C	Soul Core of Topotante	24.12	2.007e+04	75
+C	Soul Core of Zantipi	47.57	7689	155
+C	Topotante's Soul Core of Dampening	10.09	860.5	7
+C	Xipocado's Soul Core of Dominion	3.058	226.8	-22
+C	Xopec's Soul Core of Power	43.16	1749	-56
+C	Guatelitzi's Thesis	2.832e+04	4.296e+05	275
+C	Estazunti's Soul Core of Convalescence	15.77	802	3
+C	Hayoxi's Soul Core of Heatproofing	6.471	509.4	14
+C	Jiquani's Soul Core of Radiance	298.2	1.949e+04	-86
+C	Jiquani's Soul Core of Rippling	39.65	1804	1
+C	Jiquani's Soul Core of Severing	4154	4.895e+05	89
+C	Jiquani's Soul Core of Snares	46.6	550.7	35
+C	Jiquani's Soul Core of Squalls	68.15	3531	17
+C	Jiquani's Soul Core of Targeting	42.34	712.5	202
+C	Jiquani's Soul Core of Thundering	48.46	1170	89
+C	Jiquani's Thesis	2.545e+04	3.223e+05	28
+C	Opiloti's Soul Core of Assault	2255	1.906e+05	-30
+C	Quipolatl's Thesis	4440	5.18e+04	310
+C	Raven-Touched Shard	5.762e+04	5.329e+06	88
+C	Soul Core of Atmohua	23.15	2526	48
+C	Soul Core of Cholotl	25.04	2337	39
+C	Soul Core of Quipolatl	102.2	6.609e+04	-44
+C	Soul Core of Tzamoto	22.9	3263	108
+C	Soul Core of Vizoma	24.56	4592	12
+C	Soul Core of Xopec	22.27	3284	60
+C	Soul Core of Zalatl	28.94	7569	55
+C	Tacati's Soul Core of Affliction	9.975	512.9	6
+C	Tzamoto's Soul Core of Ferocity	1218	2.536e+05	98
+C	Uromoti's Soul Core of Attenuation	6.092	311.8	-9
+C	Zalatl's Soul Core of Insulation	10.75	468.1	106
+C	Bat Idol	1335	6.216e+05	-78
+C	Carved Cunning	274.7	6915	0
+C	Carved Majesty	5717	2.382e+05	69
+C	Carved Mischief	40.86	715.9	20
+C	Carved Tenacity	1077	9.056e+04	792
+C	Cat Idol	1.774	99.34	0
+C	Bear Idol	5.913	2289	2
+C	Boar Idol	4.87	1886	56
+C	Idol of Alira	4.585	169.7	-59
+C	Idol of Eeshta	77.03	1.997e+04	-49
+C	Idol of Egrin	27.61	4437	-23
+C	Idol of Eramir	5.156	76.48	-70
+C	Idol of Greust	332.2	2.979e+04	1668
+C	Idol of Maxarius	59.89	2.071e+04	9
+C	Idol of Oak	9.121	211.3	82
+C	Idol of Ralakesh	1859	1.664e+05	427
+C	Idol of the Martyr	14.22	2544	25
+C	Idol of the Sycophant	29.74	9108	42
+C	Idol of Yeena	4.106	109.5	19
+C	Owl Idol	4.234	640.2	-14
+C	Primate Idol	113.8	6.247e+04	455
+C	Stag Idol	2.771	226.3	122
+C	Stoat Idol	3.931	126.5	21
+C	Wolf Idol	1.102	61.34	10
+C	Fox Idol	54.52	8195	-53
+C	Hawk Idol	17.11	3435	-29
+C	Idol of Grold	6.912	316.8	-25
+C	Idol of Kraityn	4.722	247.1	-66
+C	Idol of Silk	5.975	78.65	-33
+C	Idol of Sirrius	382.1	2.055e+05	-36
+C	Idol of the Pharisee	3	98.99	-21
+C	Idol of Thruldana	10.68	688.4	-59
+C	Ox Idol	9.579	6127	-57
+C	Panther Idol	7.053	447.5	-28
+C	Rabbit Idol	115.2	1.035e+05	-46
+C	Snake Idol	4.062	1009	20
+C	Adept Rune	5.652	119.6	61
+C	Aldur's Legacy	5.314e+04	1.277e+07	178
+C	Ancient Rune of Animosity	0.9999	0.6667	0
+C	Ancient Rune of Blades	0.7775	1.166	-35
+C	Ancient Rune of Control	0.2631	0.8333	-44
+C	Ancient Rune of Decay	0.9999	2.5	0
+C	Ancient Rune of Detonation	0.9999	1.666	7
+C	Ancient Rune of Discovery	1.805	23.16	8
+C	Ancient Rune of Dueling	3.075	20.5	80
+C	Ancient Rune of Mechanism	2.294	6.498	4
+C	Ancient Rune of Prowess	0.4543	1.666	-42
+C	Ancient Rune of Retaliation	3.358	45.33	-36
+C	Ancient Rune of Shattering	2.021	47.5	-66
+C	Ancient Rune of Splinters	3.514	313.8	-44
+C	Ancient Rune of the Horde	5.366	97.48	4
+C	Ancient Rune of the Titan	0.9999	2.666	-50
+C	Astrid's Creativity	602.4	6.096e+05	14
+C	Betrayal of Aldur	26.14	6330	0
+C	Body Rune	9.496	719.4	30
+C	Breath of Aldur	2.279	35.31	-12
+C	Cadigan's Epiphany	167.3	6.65e+04	163
+C	Ancient Rune of Extraction	3	21	-20
+C	Ancient Rune of Witchcraft	6.309	578.3	136
+C	Countess Seske's Rune of Archery	20.71	6199	-35
+C	Courtesan Mannan's Rune of Cruelty	11.81	3425	16
+C	Craiceann's Rune of Recovery	1.271	63.99	-38
+C	Craiceann's Rune of Warding	21.62	8615	-7
+C	Emergent Possibility	2007	6.688e+04	53
+C	Farrul's Rune of the Chase	59	6.385e+04	19
+C	Farrul's Rune of the Hunt	9.383	5149	-22
+C	Fenumus' Rune of Agony	14.87	5848	37
+C	Fenumus' Rune of Draining	5.827	888	-37
+C	Fenumus' Rune of Spinning	4.216	922.5	-53
+C	Glacial Rune	6.223	715.9	-63
+C	Greater Adept Rune	1.695	585.1	-24
+C	Greater Desert Rune	0.7793	1146	-27
+C	Greater Inspiration Rune	0.3456	43.51	-49
+C	Greater Resolve Rune	1.51	585.1	-25
+C	Greater Robust Rune	5.528	7648	3
+C	Greater Rune of Leadership	230.5	2.893e+04	-30
+C	Greater Rune of Nobility	72.14	4654	5
+C	Greater Stone Rune	0.1646	13.66	-30
+C	Inspiration Rune	2.677	42.82	-46
+C	Iron Rune	23.06	3934	40
+C	Kolr's Hunt	132.1	6.829e+04	34
+C	Lesser Desert Rune	1.077	102.5	67
+C	Lesser Inspiration Rune	2.25	33	96
+C	Lesser Rebirth Rune	3.945	47.33	338
+C	Lesser Resolve Rune	4.106	214.1	48
+C	Lesser Ward Rune	2.052	6.498	-27
+C	Masterwork Rune	161	1.077e+06	45
+C	Medved's Tending	26.81	2117	-11
+C	Perfect Adept Rune	623	1.687e+04	14
+C	Perfect Body Rune	485.3	1.24e+05	51
+C	Perfect Charging Rune	664.3	1662	93
+C	Perfect Desert Rune	533.5	6.168e+04	3
+C	Perfect Glacial Rune	523.2	4.444e+04	80
+C	Perfect Inspiration Rune	629.9	5449	30
+C	Perfect Mind Rune	530.1	2.326e+04	67
+C	Perfect Stone Rune	495.6	3149	43
+C	Perfect Storm Rune	543.8	5.249e+04	4
+C	Resolve Rune	2.742	165	-32
+C	Robust Rune	5.029	419.9	-21
+C	Rune of Liberation	15.35	2871	68
+C	Rune of Confrontation	1.187	3.166	24
+C	Rune of Consistency	2.816	35.66	17
+C	Rune of Foundations	44.61	1.381e+04	30
+C	Rune of the Blossom	9.865	1029	20
+C	Saqawal's Rune of Erosion	6.581	833	6
+C	Saqawal's Rune of the Sky	23.23	1.451e+04	16
+C	Serle's Triumph	223.6	3.593e+04	127
+C	Storm Rune	3.69	698.7	-41
+C	Thane Girt's Rune of Wildness	2.092	26.5	70
+C	Thane Grannell's Rune of Mastery	4.21	561	6
+C	Thane Leld's Rune of Spring	2.804	62.16	95
+C	The Greatwolf's Rune of Willpower	8.013	1528	-30
+C	Thrud's Might	7.152	250.3	6
+C	Uhtred's Sidereus	168.6	7.27e+04	223
+C	Vorana's Carnage	61.89	7383	25
+C	Warding Rune of Armature	2.308	15	27
+C	Warding Rune of Courage	0.846	1.833	-6
+C	Warding Rune of Equinox	2.216	13.66	-66
+C	Warding Rune of Heart	9.238	994.7	14
+C	Warding Rune of Hollowing	1.032	5.332	-26
+C	Warding Rune of Obsession	0.7775	1.166	-46
+C	Warding Rune of Reinforcement	3.951	554.2	-4
+C	Warding Rune of Salvaging	2	2	-22
+C	Warding Rune of Stability	0.9999	0.4998	0
+C	Ward Rune	2.118	12	-68
+C	Desert Rune	1.594	237	-59
+C	Emergent Instinct	23.6	322.5	-42
+C	Emergent Protection	3136	2.628e+05	347
+C	Emergent Vigour	4905	2.297e+05	-22
+C	Farrul's Rune of Grace	1.806	28	63
+C	Greater Body Rune	2.991	4568	-9
+C	Greater Charging Rune	4	58.65	377
+C	Greater Glacial Rune	0.7679	981	-18
+C	Greater Iron Rune	3.058	1.984e+04	-33
+C	Greater Mind Rune	0.4478	167.1	-39
+C	Greater Rebirth Rune	0.7452	197.1	-54
+C	Greater Rune of Alacrity	1425	2.108e+05	40
+C	Greater Rune of Tithing	42.2	1814	-8
+C	Greater Storm Rune	1.161	1890	-5
+C	Greater Ward Rune	2.859	166.3	-32
+C	Hedgewitch Assandra's Rune of Wisdom	42.92	2.936e+04	-32
+C	Ire of Aldur	1.544	17.5	-47
+C	Katla's Gloom	110.8	2.171e+04	37
+C	Lady Hestra's Rune of Winter	3.204	99.34	205
+C	Lesser Adept Rune	4.805	299.5	98
+C	Lesser Body Rune	11.77	2974	150
+C	Lesser Glacial Rune	3.031	636.8	12
+C	Lesser Iron Rune	7.225	2643	29
+C	Lesser Mind Rune	0.3559	3.501	-34
+C	Lesser Robust Rune	5.462	347.6	28
+C	Lesser Stone Rune	0.3333	0.3333	0
+C	Lesser Storm Rune	2.06	540.4	-25
+C	Mind Rune	0.8643	8.498	26
+C	Passion of Aldur	7.087	437.1	20
+C	Perfect Iron Rune	519.7	2.953e+05	42
+C	Perfect Rebirth Rune	547.3	1.853e+04	57
+C	Perfect Resolve Rune	581.7	1.767e+04	7
+C	Perfect Robust Rune	509.4	1.217e+05	-1
+C	Perfect Ward Rune	464.7	1866	25
+C	Rebirth Rune	10.39	83.16	242
+C	Rune of Accumulation	10.7	423.4	54
+C	Rune of Culmination	3.828	37	168
+C	Rune of Reach	18.65	1628	-7
+C	Rune of Renown	49.6	2.425e+04	-4
+C	Rune of the Hunt	12.79	2041	205
+C	Rune of the Prism	4.619	204.8	58
+C	Rune of Vital Flame	0.8182	1.5	-14
+C	Rune of Vitality	6.368	196.3	-4
+C	Saqawal's Rune of Memory	5.679	304.8	26
+C	Stone Rune	0.4998	0.3333	-45
+C	Thane Myrk's Rune of Summer	1.065	30	-11
+C	The Greatwolf's Rune of Claws	5.225	1397	-46
+C	Warding Rune of Annihilation	4.599	34.49	12
+C	Warding Rune of Bodyguards	3.535	81.33	-52
+C	Warding Rune of Desperation	0.9999	0.1666	0
+C	Warding Rune of Disintegration	4.53	192.5	-61
+C	Warding Rune of Glancing	2.615	5.666	162
+C	Warding Rune of Nourishment	4.261	464.7	-5
+C	Warding Rune of Protection	0.9524	3.333	-3
+C	Warding Rune of Symbiosis	0.8997	3	-4
+C	Omen of Abyssal Echoes	781.3	6.401e+06	11
+C	Omen of Answered Prayers	21.72	184.7	-85
+C	Omen of Chance	3084	1.234e+06	25
+C	Omen of Dextral Annulment	1642	3.443e+06	33
+C	Omen of Dextral Crystallisation	53.94	1.938e+05	-32
+C	Omen of Dextral Erasure	1542	3.679e+06	29
+C	Omen of Gambling	1.765	1280	-70
+C	Omen of Greater Exaltation	4.151	5.783e+04	-36
+C	Omen of Light	5005	2.287e+07	19
+C	Omen of Refreshment	0.6416	447.5	-17
+C	Omen of Reinforcements	62.33	1050	-96
+C	Omen of Secret Compartments	437.1	1.828e+04	-25
+C	Omen of Sinistral Annulment	1835	3.951e+06	50
+C	Omen of Sinistral Crystallisation	50.74	1.648e+05	-20
+C	Omen of Sinistral Exaltation	13.81	8.911e+04	45
+C	Omen of Sinistral Necromancy	136.1	1.164e+06	63
+C	Omen of the Hunt	1270	4.657e+04	-89
+C	Omen of the Liege	0.8023	936.2	-32
+C	Omen of Chaotic Quantity	1.01e+04	5049	112
+C	Medved's Saga	97.48	1.835e+05	188
+C	Olroth's Saga	141.5	2.132e+05	155
+C	Omen of Amelioration	34.22	3.79e+05	-18
+C	Omen of Bartering	10.41	1.29e+05	-1
+C	Omen of Catalysing Exaltation	24.35	8.722e+04	0
+C	Omen of Chaotic Effectiveness	1.274e+04	4244	323
+C	Omen of Chaotic Monsters	8691	5793	386
+C	Omen of Chaotic Rarity	8949	1490	138
+C	Omen of Dextral Exaltation	9.342	6.161e+04	-18
+C	Omen of Dextral Necromancy	67.36	5.752e+05	127
+C	Omen of Putrefaction	10.62	2.489e+04	-57
+C	Omen of Resurgence	3.614	2.225e+04	-35
+C	Omen of Sanctification	175.7	1.248e+05	62
+C	Omen of Sinistral Erasure	1793	4.475e+06	47
+C	Omen of the Ancients	6.743	2.774e+04	-28
+C	Omen of the Blackblooded	10.88	6488	-19
+C	Omen of the Blessed	49.77	1.134e+05	-6
+C	Omen of the Sovereign	0.4392	235	-27
+C	Omen of Whittling	1298	1.603e+07	40
+C	Uhtred's Saga	200.5	5.352e+05	54
+C	Vorana's Saga	24.84	1.947e+04	-25
+C	Blazing Flux	22.84	3.324e+04	-6
+C	Chilling Flux	23.15	3.212e+04	-3
+C	Crackling Flux	22.97	3.239e+04	-8
+C	Perfect Flux	9018	6.204e+06	97
+C	Thaumaturgic Flux (Level 13)	4.333	13	-60
+C	Thaumaturgic Flux (Level 15)	11.06	29.49	26
+C	Thaumaturgic Flux (Level 16)	0.9445	2.833	-4
+C	Thaumaturgic Flux (Level 17)	0.9999	5.166	1
+C	Thaumaturgic Flux (Level 18)	0.9885	14.67	-30
+C	Thaumaturgic Flux (Level 19)	2.544	90.32	79
+C	Thaumaturgic Flux (Level 20)	13.33	609.2	-39
+C	Void Flux	33.45	3.409e+04	-16
+C	Expedition Logbook	25.45	2.228e+05	-44
+C	Ancient Concentrated Liquid Isolation	54.52	4881	-32
+C	Ancient Concentrated Liquid Suffering	48.15	4967	41
+C	Ancient Diluted Liquid Greed	3.287	70.11	-71
+C	Ancient Diluted Liquid Ire	0.6891	40.65	-21
+C	Ancient Liquid Disgust	2.164	169.5	-65
+C	Ancient Liquid Envy	1.916	106.7	1
+C	Ancient Liquid Paranoia	2.609	180.5	-35
+C	Ancient Potent Liquid Contempt	259.9	5.951e+04	838
+C	Ancient Potent Liquid Ferocity	20.02	388.9	-34
+C	Ancient Concentrated Liquid Fear	14.91	863.9	-48
+C	Ancient Diluted Liquid Guilt	0.7297	21.16	-60
+C	Ancient Liquid Despair	5.972	419.9	-54
+C	Ancient Potent Liquid Melancholy	16.27	2540	-6
+C	Concentrated Liquid Isolation	2082	1.719e+06	-32
+C	Concentrated Liquid Suffering	623	6.812e+05	-20
+C	Diluted Liquid Ire	0.5614	822.6	-27
+C	Liquid Despair	68.08	1.843e+05	-18
+C	Liquid Envy	6.949	2.433e+04	-17
+C	Liquid Paranoia	6.165	7528	-58
+C	Potent Liquid Ferocity	798.5	8.054e+05	58
+C	Concentrated Liquid Fear	209.5	4.753e+05	-20
+C	Diluted Liquid Greed	1.901	1635	-44
+C	Diluted Liquid Guilt	0.78	998.2	-47
+C	Liquid Disgust	23.04	6.154e+04	-11
+C	Potent Liquid Contempt	41.2	2.247e+04	-41
+C	Potent Liquid Melancholy	8.842	5239	-72
+C	Adaptive Catalyst	11.21	1.601e+05	242
+C	Breach Splinter	0.9039	1.558e+05	120
+C	Breachstone	313.1	4.595e+05	82
+C	Carapace Catalyst	3.982	5.228e+04	37
+C	Esh's Catalyst	14.21	1.872e+05	8
+C	Flesh Catalyst	13.16	2.467e+05	156
+C	Necrotic Catalyst	11.38	9.428e+04	75
+C	Reaver Catalyst	97.13	9.07e+05	6
+C	Refined Carapace Catalyst	20.3	1.975e+04	56
+C	Refined Chayula's Catalyst	56.97	2.412e+04	132
+C	Refined Necrotic Catalyst	241.2	1.41e+05	527
+C	Refined Skittering Catalyst	13.72	1256	-11
+C	Refined Tul's Catalyst	48.08	3.191e+04	20
+C	Sibilant Catalyst	39.72	3.518e+05	27
+C	Uul-Netol's Catalyst	4.895	4.227e+04	1
+C	Xoph's Catalyst	22.28	3.055e+05	5
+C	Chayula's Catalyst	12.36	8.195e+04	55
+C	Neural Catalyst	5.452	8.922e+04	79
+C	Refined Adaptive Catalyst	5.538	1872	52
+C	Refined Esh's Catalyst	44.26	3.127e+04	36
+C	Refined Flesh Catalyst	6.454	3920	92
+C	Refined Neural Catalyst	6.719	5080	146
+C	Refined Reaver Catalyst	81.23	4.134e+04	95
+C	Refined Sibilant Catalyst	41.2	1.874e+04	132
+C	Refined Uul-Netol's Catalyst	12.03	2537	71
+C	Refined Xoph's Catalyst	49.46	4.175e+04	41
+C	Skittering Catalyst	7.06	2.905e+04	-38
+C	Tul's Catalyst	13.89	1.775e+05	10
+C	Adaptive Alloy	7.418	808.9	295
+C	Celestial Alloy	200.3	1.165e+05	69
+C	Expansive Alloy	7.476	3328	93
+C	Liquid Verisium	19.7	5.693e+05	-28
+C	Protective Alloy	32.14	1.821e+04	311
+C	Revered Starlit Ore	16.57	71.83	272
+C	Runic Alloy	19.84	3.662e+04	40
+C	Sovereign Alloy	44.61	3.803e+04	0
+C	Swift Alloy	5.507	4096	86
+C	The Runefather's Alloy	35.38	2712	-22
+C	Transcendent Alloy	61.16	2.984e+04	25
+C	Venerable Starlit Ore	1.8	15	1
+C	Veridical Starlit Ore	21.35	722.8	44
+C	Verisium	0.02369	1.309e+05	-13
+C	Cyclonic Alloy	5.504	2495	298
+C	Exceptional Verisium	1.427	1.893e+04	4
+C	Medved's Crest of the Circle	0.2545	382.1	-6
+C	Mystic Alloy	13.94	5838	1
+C	Olroth's Crest of the Sun	26.8	1.794e+04	25
+C	Prismatic Alloy	22.84	2.189e+04	127
+C	The Runebinder's Alloy	31.83	1673	48
+C	Uhtred's Crest of the Chalice	2.512	1218	62
+C	Vorana's Crest of the Scythe	0.9359	557.6	-24
+C	Warding Starlit Ore	21.54	1917	-40
+C	Bloodvial of Eldra	228.3	6.278e+05	165
+C	Bloodvial of Komaki	266.4	7.331e+05	37
+C	Bloodvial of Sevira	91.35	2.01e+05	-31
+C	Auric Gold	592	1.971e+06	36
+C	Bloodvial of Rithva	13.94	1.523e+04	-14
+C	Sanguar Thread	1.246	1177	-39
+C	Eternal Gold	1501	7.187e+05	34
+C	Incurable Hide	111.5	1.352e+06	20
+C	Scarlet Hide	1.231	1470	-8
+C	Undying Hide	1559	5.879e+05	58
+C	Sanguar Resin	6.836	8085	40
+C	Crimson Iron	0.8987	1366	-22
+C	Sanguar Oil	37.07	1.642e+04	42
+C	Raw Bloodstone	91.25	1.263e+05	113
+C	Sanguine Iron	266.2	1.729e+06	30
+C	Sovereign Iron	1645	8.584e+05	15
+C	Vermilion Gold	7.004	5397	8
+U	Runeseeker's Call	Runic Fork	1.033e+05	75	1	0	
+U	Runeseeker's Call	Runemastered Runic Fork	1.028e+05	39	-9	0	
+U	Ironbound	Runeforged Warden Bow	2788	2	812	0	
+U	Twisted Empyrean	Aberrant Sledge	1721	340	1657	0	
+U	Makoto	Cursed Blade	1377	469	-20	0	
+U	Belmund's Bane	Winged Dagger	1377	2674	-33	0	
+U	Twisted Empyrean	Runemastered Aberrant Sledge	1033	234	200	0	
+U	Agnar	Vampiric Longsword	1033	3006	111	0	
+U	Mjölner	Runemastered Torment Club	1019	171	628	0	
+U	Agnar	Runemastered Vampiric Longsword	822.6	619	47	0	
+U	Tidebreaker	Runeforged Pointed Maul	547.3	243	30	0	
+U	Doomfletch	Runeforged Composite Bow	533.5	48	27	0	
+U	Benevolence	Commander Sword	523.2	6118	-61	0	
+U	Brutus' Lead Sprinkler	Runeforged Morning Star	344.2	150	-67	0	
+U	The Flesh Poppet	Runeforged Vicious Talisman	344.2	12	27	0	
+U	Viper's Pledge	Runeforged Bloodletting Dagger	344.2	42	0	0	
+U	Winter's Bite	Runeforged Glass Shank	344.2	35	-50	0	
+U	Rampart Raptor	Runemastered Tense Crossbow	331.5	167	-12	0	
+U	Splinter of Lorrata	Runeforged Hardwood Spear	317	7	-69	0	
+U	Pillar of the Caged God	Runemastered Long Quarterstaff	276.3	71	-51	0	
+U	Ancestral Arbalest	Runeforged Piercing Crossbow	262.5	11	-55	0	
+U	Hysseg's Claw	Runemastered Familial Talisman	251.4	44	-5	0	
+U	The Sentry	Runemastered Gothic Quarterstaff	248.6	16	4	0	
+U	Saitha's Spear	Runeforged Barbed Spear	245.9	38	-20	0	
+U	Trenchtimbre	Runeforged Spiked Club	232.1	74	-33	0	
+U	Quill Rain	Runeforged Shortbow	221.3	44	-23	0	
+U	Matsya	Runeforged Crescent Quarterstaff	207.2	29	14	0	
+U	Brain Rattler	Runemastered Studded Greatclub	188.5	10	-28	0	
+U	Skysliver	Runeforged Winged Spear	168.5	35	-20	0	
+U	Hrimnor's Hymn	Runemastered Oak Greathammer	165.8	208	20	0	
+U	Hrimnor's Hymn	Runeforged Oak Greathammer	163	39	29	0	
+U	Hiltless	Runeforged Arced Blade	151.9	222	9	0	
+U	Brutus' Lead Sprinkler	Morning Star	138.1	4875	-57	0	
+U	Death's Harp	Runeforged Dualstring Bow	138.1	15	-14	0	
+U	Tangletongue	Runeforged Forked Spear	138.1	42	-60	0	
+U	Rampart Raptor	Runeforged Tense Crossbow	138.1	180	-1	0	
+U	Sculpted Suffering	Runeforged Warpick	138.1	73	-1	0	
+U	Spiteful Floret	Runemastered Nettle Talisman	138.1	21	-26	0	
+U	Sable Edge	Covetous Blade	138.1	4957	-34	0	
+U	Greentusk	Runeforged Sanctuary Sword	138.1	141	9	0	
+U	Quecholli	Runeforged Crumbling Maul	131.2	16	10	0	
+U	Nazir's Judgement	Runeforged Steelpoint Quarterstaff	124.3	48	-1	0	
+U	Tyranny's Grip	Runemastered Ironhead Spear	124.3	406	-19	0	
+U	Frostbreath	Runeforged Slim Mace	110.5	27	163	0	
+U	Edge of Confluence	Runeforged Arced Blade	110.5	33	-56	0	
+U	Double Vision	Runeforged Dyad Crossbow	107.7	25	28	0	
+U	Guiding Palm of the Mind	Shrine Sceptre	96.69	1548	-54	0	
+U	Shyaba	Runeforged Temple Maul	96.69	53	-72	0	
+U	The Hammer of Faith	Giant Maul	96.38	2894	-30	0	
+U	Guiding Palm of the Eye	Shrine Sceptre	95.31	1494	-60	0	
+U	Brynhand's Mark	Runemastered Wooden Club	91.18	14	-46	0	
+U	Doomfletch	Composite Bow	82.88	750	48	0	
+U	Guiding Palm of the Heart	Shrine Sceptre	82.88	1597	-65	0	
+U	Pillar of the Caged God	Runeforged Long Quarterstaff	82.88	91	-61	0	
+U	Shiversting	Runeforged Bastard Sword	82.88	189	18	0	
+U	Sacred Flame	Shrine Sceptre	81.51	1502	-35	0	
+U	Seske's Spoon	Runeforged Crone Knife	80.13	39	-77	0	
+U	Brain Rattler	Runeforged Studded Greatclub	75.96	12	-8	0	
+U	Splinterheart	Runeforged Recurve Bow	72.01	283	-13	0	
+U	Amor Mandragora	Runeforged Changeling Talisman	69.05	48	-27	0	
+U	The Empty Roar	Runeforged Cultist Greathammer	69.05	32	7	0	
+U	Widowhail	Runeforged Crude Bow	69.05	45	-50	0	
+U	Redbeak	Runeforged Shortsword	69.05	40	-3	0	
+U	Periphery	Heartwood Shortbow	68.05	3192	-88	0	
+U	Mjölner	Torment Club	55.24	2092	97	0	
+U	Trephina	Runeforged Forge Maul	55.24	33	-3	0	
+U	Tyranny's Grip	Runeforged Ironhead Spear	55.24	157	-19	0	
+U	Slivertongue	Runeforged Zealot Bow	55.24	89	-50	0	
+U	Bluetongue	Runeforged Shortsword	55.24	44	-47	0	
+U	Double Vision	Runemastered Dyad Crossbow	53.87	97	92	0	
+U	Daevata's Wind	Runeforged War Spear	49.74	37	-11	0	
+U	Spiteful Floret	Runeforged Nettle Talisman	48.19	57	-14	0	
+U	Hysseg's Claw	Runeforged Familial Talisman	41.44	76	-55	0	
+U	Chainsting	Runeforged Hunting Spear	41.44	12	-41	0	
+U	Duality	Runemastered Warding Quarterstaff	41.44	961	-40	0	
+U	Fury of the King	Ashbark Talisman	27.63	3789	-1	0	
+U	Hoghunt	Runeforged Felled Greatclub	27.63	28	-48	0	
+U	The Sentry	Runeforged Gothic Quarterstaff	27.63	61	-51	0	
+U	Hoghunt	Runemastered Felled Greatclub	27.63	23	-58	0	
+U	Brynhand's Mark	Runeforged Wooden Club	27.63	36	-51	0	
+U	Serle's Grit	Runeforged Kalguuran Forgehammer	27.63	135	-1	0	
+U	Winter's Bite	Glass Shank	27.63	5031	-51	0	
+U	Collapsing Horizon	Aeonic Quarterstaff	27.63	1159	-1	0	
+U	Zalatl's Ire	Condemned Talisman	27.63	3990	-96	0	
+U	Redemption	Trarthan Cannon	26.6	4310	-37	0	
+U	Mist Whisper	Runeforged Makeshift Crossbow	15.26	51	-71	0	
+U	The Whispering Ice	Permafrost Staff	13.81	2553	-1	0	
+U	Atziri's Contempt	Pronged Spear	13.81	6579	-1	0	
+U	Adonia's Ego	Siphoning Wand	13.81	2812	-1	0	
+U	The Searing Touch	Pyrophyte Staff	13.81	6787	-86	0	
+U	Marohi Erqi	Totemic Greatclub	13.81	2456	-1	0	
+U	Chober Chaber	Runeforged Leaden Greathammer	13.81	136	-67	0	
+U	The Ordained	Grand Spear	13.81	2403	-1	0	
+U	The Raven's Flock	Perching Staff	13.81	1619	-1	0	
+U	Olrovasara	Runemastered Torment Club	13.81	308	-75	0	
+U	Seeing Stars	Runeforged Marching Mace	13.81	18	-71	0	
+U	Greentusk	Sanctuary Sword	13.81	6991	-51	0	
+U	The Sands of Time	Chronal Sceptre	13.81	572	227	0	
+U	Windripper	Greatbow	13.81	5327	-1	0	
+U	Ashcaller	Searing Wand	13.81	6191	-80	0	
+U	The Flame of Hope	Tribal Bow	13.81	9819	-75	0	
+U	Oro's Sacrifice	Twilight Longsword	13.81	7583	-51	0	
+U	Gatecrasher	Runeforged Sturdy Crossbow	13.81	319	-39	0	
+U	Splinter of Lorrata	Hardwood Spear	9.638	331	-31	0	
+U	Sylvan's Effigy	Stoic Sceptre	9.638	8533	-66	0	
+U	Penance	Conscripted Instrument	9.638	1807	-31	0	
+U	The Blood Thorn	Runeforged Wrapped Quarterstaff	9.541	10	-71	0	
+U	Liminal Coil	Twisted Wand	9.445	1552	-33	0	
+U	Voltaxic Rift	Fanatic Bow	8.577	2571	-39	0	
+U	Trenchtimbre	Spiked Club	6.746	2456	-52	0	
+U	Viper's Pledge	Bloodletting Dagger	6.746	5499	-52	0	
+U	Quill Rain	Shortbow	5.783	1426	9	0	
+U	Pillar of the Caged God	Long Quarterstaff	4.819	2150	383	0	
+U	Duality	Warding Quarterstaff	4.819	5785	128	0	
+U	Saitha's Spear	Barbed Spear	4.722	2594	49	0	
+U	Hrimnor's Hymn	Oak Greathammer	3.855	2920	-72	0	
+U	Tidebreaker	Pointed Maul	3.855	4802	-9	0	
+U	Lioneye's Glare	Heavy Bow	2.891	2147	-32	0	
+U	The Last Lament	Desolate Crossbow	2.891	2874	-45	0	
+U	Spire of Ire	Helix Spear	2.891	1522	-32	0	
+U	The Unborn Lich	Ravenous Staff	2.891	10000	174	0	
+U	Sadist's Mercy	Flanged Mace	2.891	7990	-79	0	
+U	Ironbound	Warden Bow	2.891	602	174	0	
+U	Ancestral Arbalest	Piercing Crossbow	2.891	1301	-9	0	
+U	Hand of Weeping Black	Rattling Sceptre	2.891	806	174	0	
+U	The Watcher in the Dark	Rotwood Oar	2.891	5626	-45	0	
+U	Riptide	Seaglass Spear	2.891	6862	-9	0	
+U	Skysliver	Winged Spear	2.795	2855	-34	0	
+U	Goldshaper	Construct Hammer	1.928	3936	-79	0	
+U	Widowhail	Crude Bow	0.9638	10000	-3	0	
+U	Quecholli	Crumbling Maul	0.9638	945	-9	0	
+U	Atziri's Rule	Reflecting Staff	0.9638	2663	-9	0	
+U	Cursecarver	Acrid Wand	0.9638	9032	-3	0	
+U	Dusk Vigil	Ashen Staff	0.9638	10000	-3	0	
+U	Lifesprig	Attuned Wand	0.9638	10000	-3	0	
+U	Amor Mandragora	Changeling Talisman	0.9638	8484	-9	0	
+U	The Burden of Shadows	Chiming Staff	0.9638	1279	-9	0	
+U	Matsya	Crescent Quarterstaff	0.9638	1380	-9	0	
+U	Death's Harp	Dualstring Bow	0.9638	1540	-9	0	
+U	Nebuloch	Execratus Hammer	0.9638	1782	-9	0	
+U	Hysseg's Claw	Familial Talisman	0.9638	9541	-27	0	
+U	Tangletongue	Forked Spear	0.9638	8044	-3	0	
+U	Taryn's Shiver	Gelid Staff	0.9638	1004	-54	0	
+U	The Sentry	Gothic Quarterstaff	0.9638	7809	-3	0	
+U	Chainsting	Hunting Spear	0.9638	4365	-3	0	
+U	Tyranny's Grip	Ironhead Spear	0.9638	10000	-3	0	
+U	Chober Chaber	Leaden Greathammer	0.9638	8569	-27	0	
+U	Seeing Stars	Marching Mace	0.9638	2301	-3	0	
+U	Splinterheart	Recurve Bow	0.9638	9476	-9	0	
+U	Brain Rattler	Studded Greatclub	0.9638	796	-9	0	
+U	Shyaba	Temple Maul	0.9638	4700	-9	0	
+U	Rampart Raptor	Tense Crossbow	0.9638	7167	-9	0	
+U	Olrovasara	Torment Club	0.9638	3986	-9	0	
+U	The Flesh Poppet	Vicious Talisman	0.9638	2160	-9	0	
+U	Earthbound	Voltaic Staff	0.9638	7907	-3	0	
+U	Sculpted Suffering	Warpick	0.9638	4612	-3	0	
+U	Slivertongue	Zealot Bow	0.9638	10000	-27	0	
+U	Serle's Grit	Kalguuran Forgehammer	0.9638	3594	-9	0	
+U	Surge of the Tide	Lumbering Talisman	0.9638	6691	-27	0	
+U	Spiteful Floret	Nettle Talisman	0.9638	5574	-3	0	
+U	Redbeak	Shortsword	0.9638	4844	-9	0	
+U	Bluetongue	Shortsword	0.9638	6430	-3	0	
+U	Seske's Spoon	Crone Knife	0.9638	2893	-54	0	
+U	Shiversting	Bastard Sword	0.9638	9817	-9	0	
+U	Hiltless	Arced Blade	0.9638	8376	-54	0	
+U	Elysium	Sickle Sword	0.9638	10000	-9	0	
+U	Edge of Confluence	Arced Blade	0.9638	7182	-9	0	
+U	Screamcatcher	Roaring Staff	0.9638	10000	-54	0	
+U	Death's Hand	Clasped Sceptre	0.9638	7960	-3	0	
+U	Ervig's Cane	Druidic Staff	0.9638	2767	-9	0	
+U	Ako's Answer	Barrier Quarterstaff	0.9638	1663	-9	0	
+U	Shattered Moon	Frigid Wand	0.9638	2116	-9	0	
+U	Fairgraves' Curse	Artillery Bow	0.2581	9517	-74	0	
+U	Sanguine Diviner	Bone Wand	0.2581	5963	-74	0	
+U	Sire of Shards	Chiming Staff	0.2581	6441	-74	0	
+U	The Empty Roar	Cultist Greathammer	0.2581	4553	-74	0	
+U	Double Vision	Dyad Crossbow	0.2581	9316	-74	0	
+U	Hoghunt	Felled Greatclub	0.2581	8160	-74	0	
+U	Trephina	Forge Maul	0.2581	4414	-74	0	
+U	Mist Whisper	Makeshift Crossbow	0.2581	9760	-74	0	
+U	Font of Power	Omen Sceptre	0.2581	5433	-74	0	
+U	The Dark Defiler	Rattling Sceptre	0.2581	6987	-74	0	
+U	Frostbreath	Slim Mace	0.2581	4924	-74	0	
+U	Nazir's Judgement	Steelpoint Quarterstaff	0.2581	5154	-74	0	
+U	Enezun's Charge	Volatile Wand	0.2581	6099	-74	0	
+U	Daevata's Wind	War Spear	0.2581	5802	-74	0	
+U	The Wicked Quill	Withered Wand	0.2581	8957	-74	0	
+U	Brynhand's Mark	Wooden Club	0.2581	8869	-74	0	
+U	The Blood Thorn	Wrapped Quarterstaff	0.2581	7543	-74	0	
+U	Grasp of Undeath	Galvanic Wand	0.2581	7530	-75	0	
+U	Gatecrasher	Sturdy Crossbow	0.2581	9956	-78	0	
+U	Temporalis	Runemastered Silk Robe	1.099e+06	2	14	0	
+U	Temporalis	Silk Robe	9.29e+05	33	71	0	
+U	The Master's Reach	Tethering Bands	1.48e+04	319	139	0	
+U	The Fallen Formation	Runemastered Lamellar Mail	1.305e+04	14	-62	0	
+U	The Fallen Formation	Lamellar Mail	1.033e+04	941	508	0	
+U	Sandstorm Visage	Runemastered Chain Tiara	8605	1	150	0	
+U	The Wanderer	Runemastered Leather Vest	7228	6	-96	0	
+U	Pragmatism	Runemastered Explorer Armour	6884	17	-63	0	
+U	Morior Invictus	Runemastered Grand Regalia	6299	24	42	0	
+U	The Vertex	Runemastered Tribal Mask	6075	19	10	0	
+U	Ab Aeterno	Runemastered Grand Cuisses	5163	1	2306	0	
+U	Pragmatism	Runemastered Maji Platemail	4956	15	-25	0	
+U	The Vertex	Tribal Mask	3163	1264	3	0	
+U	Tabula Rasa	Runeforged Garment	3098	20	-25	0	
+U	Hateforge	Runemastered Moulded Mitts	2926	16	124	0	
+U	The Wanderer	Leather Vest	2378	1178	19	0	
+U	Skin of the Loyal	Runeforged Garment	2100	8	-56	0	
+U	The Hallowed Monarch	Runemastered Lavish Crown	2065	17	-24	0	
+U	Pragmatism	Maji Platemail	1738	2621	-86	0	
+U	Sine Aequo	Runemastered Grand Manchettes	1721	64	-72	0	
+U	Effigy of Cruelty	Runemastered Antler Focus	1721	1	2648	0	
+U	Morior Invictus	Grand Regalia	1377	3658	-20	0	
+U	Seven-League Step	Runemastered Featherweight Boots	1170	5	0	0	
+U	Sandstorm Visage	Chain Tiara	1033	74	-5	0	
+U	Hateforge	Moulded Mitts	1033	428	734	0	
+U	Prism Guardian	Runemastered Intricate Crest Shield	1033	31	-29	0	
+U	Rathpith Globe	Runemastered Plumed Focus	1033	1	295	0	
+U	Kaom's Heart	Runeforged Conqueror Plate	929.3	38	194	0	
+U	Constricting Command	Runemastered Viper Cap	688.4	59	24	0	
+U	Forgotten Warden	Runemastered Primal Markings	688.4	47	0	0	
+U	Sunsplinter	Runemastered Array Buckler	688.4	23	0	0	
+U	The Bringer of Rain	Runemastered Decorated Helm	688.4	26	-13	0	
+U	Loreweave	Runemastered Ornate Ringmail	688.4	118	2	0	
+U	Death Articulated	Ornate Gauntlets	685	147	48	0	
+U	Maligaro's Virtuosity	Runemastered Fine Bracers	685	27	-20	0	
+U	Svalinn	Runemastered Crucible Tower Shield	681.5	294	-34	0	
+U	Hyrri's Ire	Runemastered Adorned Coat	678.1	30	-6	0	
+U	Aegis Aurora	Runemastered Deified Crest Shield	654	20	-77	0	
+U	Silks of Veneration	Runemastered Arcane Raiment	616.1	16	-70	0	
+U	Cospri's Will	Runemastered Assassin Garb	612.7	41	-23	0	
+U	Chernobog's Pillar	Runemastered Blacksteel Tower Shield	543.8	46	-41	0	
+U	Alpha's Howl	Runemastered Plumed Cap	540.4	60	-21	0	
+U	Rathpith Globe	Sacred Focus	516.3	988	1565	0	
+U	The Hallowed Monarch	Lavish Crown	475	1921	105	0	
+U	Mind of the Council	Runemastered Death Mask	461.2	11	-87	0	
+U	Reverie	Runemastered Shaman Mantle	409.6	74	43	0	
+U	Solus Ipse	Runemastered Grand Visage	409.6	11	-60	0	
+U	Trampletoe	Runemastered Trimmed Greaves	406.2	19	18	0	
+U	Crown of Eyes	Runemastered Vermeil Circlet	402.7	29	-42	0	
+U	Hand of Wisdom and Action	Runemastered Spiral Wraps	402.7	10	-1	0	
+U	Sacrosanctum	Runemastered Corvus Mantle	402.7	68	-25	0	
+U	Sine Aequo	Grand Manchettes	395.8	1422	-86	0	
+U	Redblade Banner	Runemastered Heraldric Tower Shield	368.3	35	-46	0	
+U	Decree of Flight	Runemastered Ancient Leggings	344.2	38	-45	0	
+U	Scold's Bridle	Runemastered Jade Tiara	344.2	68	0	0	
+U	Starkonja's Head	Runemastered Leatherbound Hood	344.2	23	122	0	
+U	Queen of the Forest	Runemastered Smuggler Coat	344.2	34	-44	0	
+U	Thunderfist	Runemastered Utility Wraps	344.2	8	-67	0	
+U	Leopold's Applause	Runemastered Embroidered Gloves	344.2	19	-35	0	
+U	The Surrender	Runemastered Vaal Tower Shield	344.2	13	0	0	
+U	Nightfall	Runemastered Glacial Fortress	344.2	41	-80	0	
+U	Seven-League Step	Featherweight Boots	344.2	1087	24	0	
+U	Irongrasp	Runemastered Knight Armour	344.2	32	-10	0	
+U	Pledge of Absolution	Runemastered Burnished Gauntlets	344.2	1	0	0	
+U	The Honoured Dead	Runemastered Closed Helm	344.2	12	-80	0	
+U	Kaom's Roots	Runemastered Monument Greaves	344.2	23	-89	0	
+U	Zerphi's Serape	Runemastered Reckoner Jacket	344.2	20	-50	0	
+U	Dreamer's Benediction	Runemastered Spiral Wraps	344.2	10	-38	0	
+U	The Celestial Brace	Runemastered Destroyer Mitts	344.2	1	0	0	
+U	Decree of Acuity	Runemastered Ancient Visor	343.8	51	-43	0	
+U	Essentia Sanguis	Runemastered Furtive Wraps	342.1	16	-1	0	
+U	The Leviathan	Runemastered Chieftain Cuirass	340.8	13	-67	0	
+U	Nightwalker	Runemastered Frayed Shoes	340	21	-15	0	
+U	Atziri's Splendour	Runemastered Sacrificial Regalia	335.2	19	-1	0	
+U	The Covenant	Runemastered Altar Robe	331.7	4	43	0	
+U	Cornathaum	Runemastered Heavy Crown	322.5	8	2	0	
+U	Crest of Ardura	Runemastered Jingling Crest Shield	293.7	56	-57	0	
+U	Abyssus	Runemastered Goliath Greathelm	293.6	14	-66	0	
+U	The Coming Calamity	Runemastered Heroic Armour	285.6	128	-59	0	
+U	Torchoak Step	Runemastered Reefsteel Greaves	278.8	12	204	0	
+U	Myris Uxor	Runemastered Covert Hood	272	16	78	0	
+U	Bones of Ullr	Runemastered Lattice Sandals	272	120	-16	0	
+U	Veil of the Night	Runemastered Martyr Crown	271.8	5	-15	0	
+U	Couture of Crimson	Runemastered Gilded Vestments	269.3	20	-80	0	
+U	Elevore	Runemastered Hunter Hood	267.9	38	-40	0	
+U	The Brass Dome	Runeforged Champion Cuirass	265.2	68	14	0	
+U	Heatshiver	Runemastered Velvet Cap	265.2	36	-23	0	
+U	Stalwart Ode	Runemastered Laminate Buckler	258.4	12	-25	0	
+U	Perfidy	Runemastered Knight Armour	244.8	19	-72	0	
+U	Cloak of Flame	Runemastered Silk Robe	239.4	33	-28	0	
+U	Quatl's Molt	Runemastered Serpentscale Coat	216.2	10	-66	0	
+U	Darkray Vectors	Runemastered Braced Sabatons	214.9	29	-80	0	
+U	Svalinn	Crucible Tower Shield	204	2914	46	0	
+U	Arvil's Wheel	Runemastered Hardwood Targe	204	31	37	0	
+U	Powertread	Runemastered Hunting Shoes	204	43	-21	0	
+U	Atziri's Acuity	Runemastered Moulded Mitts	204	29	4	0	
+U	Glimpse of Chaos	Runemastered Tribal Mask	202.6	10	261	0	
+U	Indigon	Runemastered Magus Tiara	191.8	32	-69	0	
+U	Cloak of Defiance	Runemastered Havoc Raiment	190.4	19	-45	0	
+U	Icetomb	Runemastered Mail Vestments	179.5	12	144	0	
+U	Wake of Destruction	Runemastered Secured Leggings	176.8	37	-49	0	
+U	Doryani's Prototype	Runemastered Scale Mail	176.8	21	14	0	
+U	Windscream	Runemastered Feathered Sandals	172.7	20	51	0	
+U	Duskblight	Runemastered Bold Sabatons	164.6	28	-26	0	
+U	Greymake	Runemastered Brimmed Helm	163.2	21	29	0	
+U	Vestige of Darkness	Runemastered Tenebrous Crown	159.1	54	-37	0	
+U	Lightning Coil	Runemastered Ancestral Mail	152.3	15	-53	0	
+U	Thrillsteel	Runemastered Spired Greathelm	151	12	-2	0	
+U	Loreweave	Ornate Ringmail	148.2	3722	-34	0	
+U	Atziri's Step	Runemastered Cinched Boots	144.2	34	-58	0	
+U	Sorrowshroud	Runemastered Ascetic Garb	144.2	34	-65	0	
+U	Beetlebite	Runemastered Threaded Shoes	138.7	42	-19	0	
+U	Blackbraid	Runeforged Fur Plate	136	83	-8	0	
+U	Sierran Inheritance	Runemastered Marabout Garb	136	15	29	0	
+U	Plaguefinger	Runemastered Gauze Wraps	136	47	-57	0	
+U	Blueflame Bracers	Runemastered Goldcast Cuffs	136	315	-60	0	
+U	Treefingers	Runemastered Riveted Mitts	136	81	-60	0	
+U	Snakebite	Runemastered Spined Bracers	136	17	-48	0	
+U	Ghostwrithe	Runemastered Tattered Robe	136	17	-27	0	
+U	Atziri's Disdain	Runemastered Gold Circlet	136	41	-54	0	
+U	Legionstride	Runemastered Rough Greaves	136	94	-60	0	
+U	Yriel's Fostering	Runemastered Strider Vest	136	11	-87	0	
+U	Irongrasp	Knight Armour	136	1930	46	0	
+U	Thunderstep	Runemastered Studded Boots	134.7	165	-61	0	
+U	Deathblow	Runemastered Doubled Gauntlets	133.3	15	20	0	
+U	Obern's Bastion	Runemastered Stacked Sabatons	133.3	30	-70	0	
+U	Vis Mortis	Runemastered Scholar's Raiment	133.3	10	-68	0	
+U	The Black Insignia	Runemastered Corsair Cap	125.1	18	-71	0	
+U	Apep's Supremacy	Runemastered Voodoo Focus	125.1	13	-64	0	
+U	Daresso's Defiance	Runemastered Gladiator Armour	123.7	28	-40	0	
+U	Kaom's Heart	Conqueror Plate	122.4	413	13	0	
+U	Mask of the Stitched Demon	Runemastered Feathered Tiara	117	7	-83	0	
+U	Tabula Rasa	Garment	108.8	311	-21	0	
+U	Nightscale	Runemastered Pauascale Gloves	108.8	92	64	0	
+U	Blood Price	Runemastered Fierce Greathelm	108.8	451	-56	0	
+U	Sands of Silk	Runemastered Shrouded Vest	106.1	40	-40	0	
+U	Goldrim	Runemastered Felt Cap	103.4	24	-39	0	
+U	Saffell's Frame	Runemastered Emblem Crest Shield	99.27	12	542	0	
+U	Prism Guardian	Intricate Crest Shield	95.21	4359	-67	0	
+U	Belly of the Beast	Runemastered Explorer Armour	95.21	94	-11	0	
+U	Birth of Fury	Runemastered Stone Greaves	95.21	90	-38	0	
+U	Ashrend	Runemastered Pathfinder Coat	95.21	11	5	0	
+U	Corona of the Red Sun	Runemastered Warrior Greathelm	95.21	32	-38	0	
+U	Candlemaker	Runemastered Sombre Gloves	95.21	86	-70	0	
+U	Tetzlapokal's Desire	Runemastered Votive Raiment	88.39	16	8158	0	
+U	Bloodbarrier	Runemastered Iron Buckler	87.05	28	-72	0	
+U	Sunsplinter	Array Buckler	81.61	2340	32	0	
+U	Cadiro's Gambit	Primed Quiver	81.61	971	-47	0	
+U	Apron of Emiran	Runemastered Hermit Garb	81.61	80	-76	0	
+U	Serpent's Lesson	Runemastered Tonal Focus	81.61	11	-88	0	
+U	Aurseize	Runemastered Layered Gauntlets	76.17	17	29	0	
+U	Soul Mantle	Runemastered Sacrificial Mantle	70.7	33	-9	0	
+U	The Bringer of Rain	Decorated Helm	68.01	2407	-12	0	
+U	Crown of Eyes	Vermeil Circlet	68.01	3177	46	0	
+U	Bushwhack	Runemastered Lizardscale Boots	68.01	82	-56	0	
+U	Enfolding Dawn	Runemastered Pilgrim Vestments	68.01	166	-12	0	
+U	Valako's Vice	Runemastered Plate Gauntlets	68.01	43	-30	0	
+U	Facebreaker	Runemastered Stocky Mitts	68.01	21	-54	0	
+U	Deathrattle	Runemastered Twig Focus	68.01	12	-38	0	
+U	Atsak's Sight	Runemastered Veiled Mask	68.01	79	-68	0	
+U	Gamblesprint	Runemastered Embossed Boots	68.01	21	-12	0	
+U	Corpsewade	Runemastered Iron Greaves	68.01	59	-24	0	
+U	Briarpatch	Runemastered Laced Boots	68.01	25	19	0	
+U	Wings of Caelyn	Runemastered Rusted Greathelm	68.01	12	54	0	
+U	Empire's Grasp	Runemastered Titan Mitts	68.01	25	58	0	
+U	Caged Mammoth	Runemastered Titan Mitts	68.01	18	-74	0	
+U	Painter's Servant	Runemastered Torn Gloves	66.64	89	-12	0	
+U	Voll's Protector	Runemastered Ironclad Vestments	62.58	27	-47	0	
+U	The Three Dragons	Runemastered Solid Mask	62.58	9	-49	0	
+U	The Infinite Pursuit	Runemastered Bronze Greaves	62.02	24	-71	0	
+U	The Hollow Mask	Runemastered Hewn Mask	59.82	25	-30	0	
+U	Greymake	Brimmed Helm	58.38	3572	-25	0	
+U	Ghostmarch	Runemastered Threaded Shoes	56.52	6	-75	0	
+U	Chernobog's Pillar	Blacksteel Tower Shield	54.38	6903	-30	0	
+U	Redflare Conduit	Runemastered Anchorite Garb	54.38	69	-65	0	
+U	Doedre's Tenure	Runemastered Stitched Gloves	54.38	36	-68	0	
+U	Rise of the Phoenix	Runemastered Omen Crest Shield	54.38	29	-41	0	
+U	Waveshaper	Runemastered Tideseer Mantle	54.38	82	-30	0	
+U	The Auspex	Runemastered Exquisite Vest	54.38	9	-87	0	
+U	Greed's Embrace	Runemastered Vaal Cuirass	54.38	26	-65	0	
+U	Alpha's Howl	Plumed Cap	54.38	3310	-50	0	
+U	Crown of the Victor	Runemastered Iron Crown	53.04	65	47	0	
+U	Radiant Grief	Runemastered Lace Hood	53.04	346	-73	0	
+U	Window to Paradise	Runemastered Barricade Tower Shield	52.35	28	-36	0	
+U	Ironride	Runemastered Visored Helm	44.88	14	-85	0	
+U	Crown of the Pale King	Runemastered Cultist Crown	43.51	13	-60	0	
+U	Leopold's Applause	Embroidered Gloves	40.79	2397	-62	0	
+U	Thrillsteel	Spired Greathelm	40.79	1277	164	0	
+U	The Black Doubt	Runemastered Hexer's Robe	40.79	13	65	0	
+U	Edyrn's Tusks	Runemastered Iron Cuirass	40.79	112	-34	0	
+U	Titanrot Cataphract	Runemastered Maraketh Cuirass	40.79	125	-46	0	
+U	Wondertrap	Runemastered Silk Slippers	40.79	38	-88	0	
+U	Lochtonial Caress	Runemastered Tempered Mitts	40.79	92	-32	0	
+U	The Prisoner's Manacles	Runemastered Verisium Cuffs	40.79	21	-24	0	
+U	Wanderlust	Runemastered Wrapped Sandals	40.79	37	-12	0	
+U	Dunkelhalt	Runemastered Leather Buckler	40.79	14	-82	0	
+U	Dreadfist	Runemastered Bolstered Mitts	40.79	38	-47	0	
+U	The Smiling Knight	Runemastered Cowled Helm	40.79	26	-48	0	
+U	Lycosidae	Runemastered Rampart Tower Shield	40.79	23	-22	0	
+U	Threaded Light	Runemastered Woven Focus	40.79	22	164	0	
+U	Horns of Brynden	Runemastered Rusted Greathelm	40.79	13	-47	0	
+U	Vow of Naoma	Runemastered Wayfarer Jacket	40.79	19	-12	0	
+U	Dustbloom	Runemastered Studded Vest	40.34	27	-43	0	
+U	Grip of Winter	Runemastered Firm Bracers	39.65	29	-15	0	
+U	Gloamgown	Runemastered Elementalist Robe	39.65	29	-49	0	
+U	Gravebind	Runemastered Rope Cuffs	38.07	9	-72	0	
+U	Calgyra's Arc	Runemastered Ornate Buckler	33.31	10	-78	0	
+U	Decree of Loyalty	Runemastered Ancient Mail	32.41	7	-79	0	
+U	Killjoy	Runemastered Buckled Wraps	31.28	14	-91	0	
+U	Feathered Fortress	Runemastered Crescent Targe	31.23	34	-89	0	
+U	The Vile Knight	Runemastered Shielded Helm	29.74	11	9	0	
+U	The Unleashed	Runemastered Revered Vestments	29.48	61	-40	0	
+U	Kitoko's Current	Runemastered Jewelled Gloves	29.23	39	-75	0	
+U	Mask of the Sanguimancer	Runemastered Face Mask	28.56	12	-76	0	
+U	Jarngreipr	Runemastered Ringmail Gauntlets	28.56	32	-54	0	
+U	Maligaro's Virtuosity	Fine Bracers	27.2	1625	76	0	
+U	Skin of the Loyal	Garment	27.2	470	76	0	
+U	Treefingers	Riveted Mitts	27.2	4155	-41	0	
+U	Hand of Wisdom and Action	Spiral Wraps	27.2	710	-65	0	
+U	Trampletoe	Trimmed Greaves	27.2	1610	-12	0	
+U	Reverie	Shaman Mantle	27.2	3625	-12	0	
+U	Doomgate	Runemastered Braced Tower Shield	27.2	17	17	0	
+U	Leer Cast	Runemastered Hooded Mask	27.2	16	-78	0	
+U	The Knight-errant	Runemastered Mail Sabatons	27.2	19	-40	0	
+U	Foxshade	Runemastered Quilted Vest	27.2	35	-12	0	
+U	Idle Hands	Runemastered Sectioned Bracers	27.2	41	-41	0	
+U	Wandering Reliquary	Runemastered Steel Plate	27.2	13	23	0	
+U	Northpaw	Runemastered Suede Bracers	27.2	58	-99	0	
+U	Gloomform	Runemastered Waxed Jacket	27.2	621	-90	0	
+U	Horror's Flight	Engraved Bracers	27.2	2686	-65	0	
+U	Demon Stitcher	Runemastered Intricate Gloves	27.2	29	-41	0	
+U	Widow's Reign	Runemastered Knight Armour	27.2	25	-87	0	
+U	Alkem Eira	Runemastered Blazon Crest Shield	27.2	11	-48	0	
+U	Aegis Aurora	Deified Crest Shield	27.2	1946	-12	0	
+U	Pariah's Embrace	Runemastered Cloaked Mail	26.96	52	-61	0	
+U	The Biting Gale	Runemastered Full Plate	25.73	19	66	0	
+U	Essentia Sanguis	Furtive Wraps	24.78	3974	-20	0	
+U	Constricting Command	Viper Cap	24.68	4352	-45	0	
+U	The Eternal Spark	Runemastered Crystal Focus	23.5	18	-88	0	
+U	Visage of Ayah	Runemastered Beaded Circlet	23.12	18	-50	0	
+U	The Barrow Dweller	Runemastered Rogue Armour	22.8	27	-26	0	
+U	Carrion Call	Runemastered Engraved Focus	21.81	13	-84	0	
+U	The Mutable Star	Runemastered Cleric Vestments	19.83	21	-69	0	
+U	Shankgonne	Runemastered Covered Sabatons	19.83	13	-79	0	
+U	Briskwrap	Runemastered Rhoahide Coat	19.19	36	-38	0	
+U	Luminous Pace	Runemastered Straw Sandals	19.03	17	-69	0	
+U	Oaksworn	Runemastered Sigil Crest Shield	15.72	16	-66	0	
+U	The Devouring Diadem	Runemastered Wicker Tiara	15.27	18	-55	0	
+U	Asphyxia's Wrath	Broadhead Quiver	13.6	2928	-12	0	
+U	Mind of the Council	Death Mask	13.6	835	192	0	
+U	Goldrim	Felt Cap	13.6	3770	-12	0	
+U	Blood Price	Fierce Greathelm	13.6	7799	-78	0	
+U	Blackbraid	Fur Plate	13.6	5088	-56	0	
+U	Ab Aeterno	Grand Cuisses	13.6	377	-12	0	
+U	Cornathaum	Heavy Crown	13.6	1010	-56	0	
+U	Perfidy	Knight Armour	13.6	4979	-56	0	
+U	Indigon	Magus Tiara	13.6	606	1069	0	
+U	Cloak of Flame	Silk Robe	13.6	2909	-56	0	
+U	Candlemaker	Sombre Gloves	13.6	8548	-82	0	
+U	Bones of Ullr	Lattice Sandals	13.6	10000	-54	0	
+U	Decree of Flight	Ancient Leggings	13.6	4548	-12	0	
+U	Bramblejack	Runemastered Rusted Cuirass	13.6	36	-71	0	
+U	The Rat Cage	Runemastered Scout's Vest	13.6	16	-53	0	
+U	Black Sun Crest	Runemastered Wrapped Greathelm	13.6	61	-54	0	
+U	Facebreaker	Stocky Mitts	13.6	2108	-12	0	
+U	Nightfall	Glacial Fortress	13.6	1934	-56	0	
+U	Deidbell	Runemastered Elite Greathelm	13.6	13	-12	0	
+U	Bristleboar	Runemastered Leather Vest	13.6	42	-56	0	
+U	Wulfsbane	Runemastered Painted Tower Shield	13.6	13	-87	0	
+U	Rondel de Ezo	Runemastered Plated Buckler	13.6	6	-25	0	
+U	Nocturne	Runemastered Wooden Buckler	13.6	22	-95	0	
+U	Keeper of the Arc	Runemastered Spiritbone Crown	13.6	105	-56	0	
+U	Dionadair	Runemastered Splintered Tower Shield	13.6	16	-56	0	
+U	Pledge of Absolution	Burnished Gauntlets	13.6	1182	290	0	
+U	Hyrri's Ire	Adorned Coat	13.6	3927	-56	0	
+U	Zerphi's Serape	Reckoner Jacket	13.6	3013	-77	0	
+U	Thunderstep	Studded Boots	13.6	8312	-12	0	
+U	Eyes of the Runefather	Runemastered Venerable Defender	13.23	256	-14	0	
+U	Shackles of the Wretched	Runemastered Aged Cuffs	13.17	15	-72	0	
+U	Erian's Cobble	Runemastered Guarded Helm	12.86	19	-58	0	
+U	Prayers for Rain	Runemastered Keth Raiment	12.74	30	-66	0	
+U	Crown of Thorns	Runemastered Twig Circlet	12.49	18	-60	0	
+U	Bitterbloom	Runemastered Feathered Robe	12.07	19	-79	0	
+U	Kaltenhalt	Runemastered Ridged Buckler	11.9	13	-75	0	
+U	Coat of Red	Runemastered Chain Mail	10.7	29	-31	0	
+U	Crown of the Victor	Iron Crown	9.913	1942	-36	0	
+U	Atziri's Splendour	Sacrificial Regalia	9.913	6717	-36	0	
+U	Ghostwrithe	Tattered Robe	9.913	1647	-36	0	
+U	Innsmouth	Runemastered Shabby Hood	9.913	16	-83	0	
+U	Silverthorne	Runemastered Spiked Buckler	9.913	17	-79	0	
+U	Decree of Acuity	Ancient Visor	9.813	4788	181	0	
+U	Abyssus	Goliath Greathelm	9.813	3372	111	0	
+U	Kaom's Roots	Monument Greaves	9.813	1466	744	0	
+U	Windscream	Feathered Sandals	7.93	6013	-49	0	
+U	Plaguefinger	Gauze Wraps	7.93	4632	-49	0	
+U	The Lethal Draw	Sacral Quiver	7.93	2096	-49	0	
+U	Bronzebeard	Runemastered Horned Crown	7.435	16	-37	0	
+U	Ezomyte Peak	Runemastered Soldier Greathelm	7.435	16	-87	0	
+U	Redblade Banner	Heraldric Tower Shield	6.939	4764	-55	0	
+U	Cospri's Will	Assassin Garb	5.948	3382	-62	0	
+U	The Brass Dome	Champion Cuirass	4.956	6272	-15	0	
+U	Myris Uxor	Covert Hood	4.956	2002	42	0	
+U	Atziri's Acuity	Moulded Mitts	4.956	2936	-68	0	
+U	The Sunken Vessel	Runemastered Knight Armour	4.956	76	-68	0	
+U	The Honoured Dead	Closed Helm	4.956	6605	-68	0	
+U	The Covenant	Altar Robe	3.965	950	-15	0	
+U	Necromantle	Runemastered Bone Raiment	3.965	31	-84	0	
+U	Silks of Veneration	Arcane Raiment	3.965	2515	14	0	
+U	Fidelio	Shaded Mask	3.965	1375	-74	0	
+U	Atziri's Step	Cinched Boots	2.974	7688	-81	0	
+U	Assailum	Closed Helm	2.974	1889	-36	0	
+U	Deathblow	Doubled Gauntlets	2.974	3186	-36	0	
+U	Belly of the Beast	Explorer Armour	2.974	5493	-81	0	
+U	Solus Ipse	Grand Visage	2.974	524	-80	0	
+U	Elevore	Hunter Hood	2.974	1812	-81	0	
+U	Wake of Destruction	Secured Leggings	2.974	7664	-36	0	
+U	Queen of the Forest	Smuggler Coat	2.974	1851	-80	0	
+U	Snakebite	Spined Bracers	2.974	4092	-36	0	
+U	Keeper of the Arc	Spiritbone Crown	2.974	2015	28	0	
+U	Thunderfist	Utility Wraps	2.974	3509	28	0	
+U	The Surrender	Vaal Tower Shield	2.974	1978	28	0	
+U	The Celestial Brace	Destroyer Mitts	2.974	925	-15	0	
+U	The Thaumic Draw	Volant Quiver	2.974	5700	156	0	
+U	Sacrosanctum	Corvus Mantle	1.983	4848	-66	0	
+U	Cloak of Defiance	Havoc Raiment	1.983	5227	-57	0	
+U	The Coming Calamity	Heroic Armour	1.983	7909	-87	0	
+U	Powertread	Hunting Shoes	1.983	2398	70	0	
+U	Scold's Bridle	Jade Tiara	1.983	3417	-57	0	
+U	Crest of Ardura	Jingling Crest Shield	1.983	6589	-65	0	
+U	Icetomb	Mail Vestments	1.983	999	-15	0	
+U	Sierran Inheritance	Marabout Garb	1.983	1120	70	0	
+U	Jarngreipr	Ringmail Gauntlets	1.983	4218	70	0	
+U	Gravebind	Rope Cuffs	1.983	1106	-15	0	
+U	Doryani's Prototype	Scale Mail	1.983	1201	-41	0	
+U	Sands of Silk	Shrouded Vest	1.983	2589	70	0	
+U	Heatshiver	Velvet Cap	1.983	1835	-66	0	
+U	Wanderlust	Wrapped Sandals	1.983	3874	-43	0	
+U	The Auspex	Exquisite Vest	1.983	1740	-41	0	
+U	Vestige of Darkness	Tenebrous Crown	1.983	6294	-57	0	
+U	Sorrowshroud	Ascetic Garb	1.983	4721	-15	0	
+U	Lightning Coil	Ancestral Mail	0.9913	3143	-15	0	
+U	Effigy of Cruelty	Antler Focus	0.9913	1182	-15	0	
+U	Dreadfist	Bolstered Mitts	0.9913	6463	-15	0	
+U	Darkray Vectors	Braced Sabatons	0.9913	1855	-72	0	
+U	The Mutable Star	Cleric Vestments	0.9913	3092	-15	0	
+U	The Black Insignia	Corsair Cap	0.9913	1531	-15	0	
+U	Saffell's Frame	Emblem Crest Shield	0.9913	1078	-15	0	
+U	Mask of the Sanguimancer	Face Mask	0.9913	2177	-15	0	
+U	Mask of the Stitched Demon	Feathered Tiara	0.9913	1166	-15	0	
+U	Couture of Crimson	Gilded Vestments	0.9913	1972	-15	0	
+U	Blueflame Bracers	Goldcast Cuffs	0.9913	6489	-72	0	
+U	Arvil's Wheel	Hardwood Targe	0.9913	8620	-72	0	
+U	Apron of Emiran	Hermit Garb	0.9913	4325	-15	0	
+U	Leer Cast	Hooded Mask	0.9913	5595	-57	0	
+U	Bloodbarrier	Iron Buckler	0.9913	809	-15	0	
+U	Radiant Grief	Lace Hood	0.9913	10000	-94	0	
+U	Aurseize	Layered Gauntlets	0.9913	1478	-57	0	
+U	Starkonja's Head	Leatherbound Hood	0.9913	3359	-83	0	
+U	Veil of the Night	Martyr Crown	0.9913	333	-72	0	
+U	Mahuxotl's Machination	Omen Crest Shield	0.9913	1556	-15	0	
+U	Ashrend	Pathfinder Coat	0.9913	1240	-15	0	
+U	Drillneck	Penetrating Quiver	0.9913	8058	-79	0	
+U	Enfolding Dawn	Pilgrim Vestments	0.9913	8202	-57	0	
+U	Voll's Protector	Plated Vestments	0.9913	1502	-15	0	
+U	Foxshade	Quilted Vest	0.9913	6358	-15	0	
+U	Legionstride	Rough Greaves	0.9913	3290	-72	0	
+U	Wings of Caelyn	Rusted Greathelm	0.9913	1792	-9	0	
+U	Quatl's Molt	Serpentscale Coat	0.9913	2413	-15	0	
+U	Yriel's Fostering	Strider Vest	0.9913	2419	-15	0	
+U	Northpaw	Suede Bracers	0.9913	2928	-15	0	
+U	Ghostmarch	Threaded Shoes	0.9913	1336	-57	0	
+U	Murkshaft	Toxic Quiver	0.9913	4187	-57	0	
+U	Glimpse of Chaos	Tribal Mask	0.9913	2351	-15	0	
+U	Greed's Embrace	Vaal Cuirass	0.9913	1758	-15	0	
+U	Beyond Reach	Visceral Quiver	0.9913	1518	-15	0	
+U	Ironride	Visored Helm	0.9913	793	-9	0	
+U	Apep's Supremacy	Voodoo Focus	0.9913	1159	-15	0	
+U	Tetzlapokal's Desire	Votive Raiment	0.9913	1335	-15	0	
+U	Decree of Loyalty	Ancient Mail	0.9913	3991	-27	0	
+U	Forgotten Warden	Primal Markings	0.9913	10000	-83	0	
+U	The Unleashed	Revered Vestments	0.9913	573	-57	0	
+U	Eyes of the Runefather	Venerable Defender	0.9913	1724	-15	0	
+U	Horns of Brynden	Rusted Greathelm	0.9913	2397	-57	0	
+U	Vis Mortis	Scholar's Raiment	0.9913	1179	-57	0	
+U	Beetlebite	Threaded Shoes	0.9913	8218	-15	0	
+U	The Leviathan	Chieftain Cuirass	0.9913	2144	-15	0	
+U	Spinehail	Penetrating Quiver	0.9913	1606	-9	0	
+U	Dreamer's Benediction	Spiral Wraps	0.9913	7358	-15	0	
+U	Birth of Fury	Stone Greaves	0.981	9904	-58	0	
+U	Duskblight	Bold Sabatons	0.981	10000	-16	0	
+U	Redflare Conduit	Anchorite Garb	0.888	4824	-24	0	
+U	Window to Paradise	Barricade Tower Shield	0.888	4120	-18	0	
+U	Visage of Ayah	Beaded Circlet	0.888	6319	-35	0	
+U	The Infinite Pursuit	Bronze Greaves	0.888	6779	-18	0	
+U	Pariah's Embrace	Cloaked Mail	0.888	8890	-18	0	
+U	The Smiling Knight	Cowled Helm	0.888	5305	-18	0	
+U	Crown of the Pale King	Cultist Crown	0.888	4827	-18	0	
+U	Carrion Call	Engraved Focus	0.888	6129	-33	0	
+U	Grip of Winter	Firm Bracers	0.888	10000	-18	0	
+U	Atziri's Disdain	Gold Circlet	0.888	9812	-24	0	
+U	Erian's Cobble	Guarded Helm	0.888	9942	-18	0	
+U	The Hollow Mask	Hewn Mask	0.888	4843	-18	0	
+U	Demon Stitcher	Intricate Gloves	0.888	5627	-18	0	
+U	Edyrn's Tusks	Iron Cuirass	0.888	9739	-24	0	
+U	Corpsewade	Iron Greaves	0.888	6626	-18	0	
+U	Kitoko's Current	Jewelled Gloves	0.888	5978	-18	0	
+U	Prayers for Rain	Keth Raiment	0.888	5540	-18	0	
+U	Widow's Reign	Knight Armour	0.888	1765	-35	0	
+U	Briarpatch	Laced Boots	0.888	5104	-18	0	
+U	Bushwhack	Lizardscale Boots	0.888	10000	-24	0	
+U	The Knight-errant	Mail Sabatons	0.888	5263	-18	0	
+U	Rise of the Phoenix	Omen Crest Shield	0.888	3200	-24	0	
+U	Calgyra's Arc	Ornate Buckler	0.888	3762	-18	0	
+U	Nightscale	Pauascale Gloves	0.888	9949	-24	0	
+U	Valako's Vice	Plate Gauntlets	0.888	7450	-18	0	
+U	Lycosidae	Rampart Tower Shield	0.888	3936	-18	0	
+U	Soul Mantle	Sacrificial Mantle	0.888	5108	-35	0	
+U	The Rat Cage	Scout's Vest	0.888	4982	-18	0	
+U	Idle Hands	Sectioned Bracers	0.888	6800	-18	0	
+U	Wondertrap	Silk Slippers	0.888	5791	-18	0	
+U	The Three Dragons	Solid Mask	0.888	5609	-18	0	
+U	Obern's Bastion	Stacked Sabatons	0.888	7922	-18	0	
+U	Doedre's Tenure	Stitched Gloves	0.888	10000	-24	0	
+U	Luminous Pace	Straw Sandals	0.888	8607	-24	0	
+U	Lochtonial Caress	Tempered Mitts	0.888	9099	-24	0	
+U	Waveshaper	Tideseer Mantle	0.888	10000	-18	0	
+U	Empire's Grasp	Titan Mitts	0.888	5022	-18	0	
+U	Serpent's Lesson	Tonal Focus	0.888	592	-18	0	
+U	Painter's Servant	Torn Gloves	0.888	7091	-24	0	
+U	Deathrattle	Twig Focus	0.888	4544	-85	0	
+U	Atsak's Sight	Veiled Mask	0.888	8044	-24	0	
+U	Corona of the Red Sun	Warrior Greathelm	0.888	9959	-24	0	
+U	Gloomform	Waxed Jacket	0.888	10000	-24	0	
+U	Threaded Light	Woven Focus	0.888	5015	-24	0	
+U	Black Sun Crest	Wrapped Greathelm	0.888	10000	-18	0	
+U	The Prisoner's Manacles	Kalguuran Cuffs	0.888	5761	-18	0	
+U	Geofri's Sanctuary	Revered Vestments	0.888	9496	-24	0	
+U	Nightwalker	Frayed Shoes	0.888	10000	-24	0	
+U	The Biting Gale	Full Plate	0.888	6245	-18	0	
+U	Vow of Naoma	Wayfarer Jacket	0.888	5531	-18	0	
+U	Killjoy	Buckled Wraps	0.888	1959	-35	0	
+U	Daresso's Defiance	Gladiator Armour	0.888	10000	-18	0	
+U	Caged Mammoth	Titan Mitts	0.888	6953	-18	0	
+U	Shackles of the Wretched	Aged Cuffs	0.8536	4140	-21	0	
+U	The Vile Knight	Shielded Helm	0.8261	5174	-24	0	
+U	Dunkelhalt	Leather Buckler	0.5232	6465	-52	0	
+U	Torchoak Step	Reefsteel Greaves	0.4956	10000	-54	0	
+U	Gloamgown	Elementalist Robe	0.4819	5700	-56	0	
+U	Alkem Eira	Blazon Crest Shield	0.2616	4193	-76	0	
+U	Necromantle	Bone Raiment	0.2616	10000	-53	0	
+U	Doomgate	Braced Tower Shield	0.2616	7428	-76	0	
+U	Coat of Red	Chain Mail	0.2616	7389	-76	0	
+U	Shankgonne	Covered Sabatons	0.2616	5616	-76	0	
+U	Gamblesprint	Embossed Boots	0.2616	5359	-76	0	
+U	Bitterbloom	Feathered Robe	0.2616	5587	-76	0	
+U	Blackgleam	Fire Quiver	0.2616	5887	-76	0	
+U	The Black Doubt	Hexer's Robe	0.2616	5719	-76	0	
+U	Bronzebeard	Horned Crown	0.2616	4260	-76	0	
+U	Bristleboar	Leather Vest	0.2616	7931	-76	0	
+U	Titanrot Cataphract	Maraketh Cuirass	0.2616	9852	-76	0	
+U	Wulfsbane	Painted Tower Shield	0.2616	3900	-76	0	
+U	Rondel de Ezo	Plated Buckler	0.2616	3848	-76	0	
+U	Kaltenhalt	Ridged Buckler	0.2616	6723	-76	0	
+U	The Barrow Dweller	Rogue Armour	0.2616	7660	-76	0	
+U	Bramblejack	Rusted Cuirass	0.2616	7244	-76	0	
+U	Innsmouth	Shabby Hood	0.2616	7916	-76	0	
+U	Oaksworn	Sigil Crest Shield	0.2616	7810	-76	0	
+U	Ezomyte Peak	Soldier Greathelm	0.2616	9133	-76	0	
+U	Silverthorne	Spiked Buckler	0.2616	6171	-76	0	
+U	Dionadair	Splintered Tower Shield	0.2616	6222	-76	0	
+U	Wandering Reliquary	Steel Plate	0.2616	5707	-76	0	
+U	Dustbloom	Studded Vest	0.2616	7966	-76	0	
+U	Crown of Thorns	Twig Circlet	0.2616	9949	-76	0	
+U	The Devouring Diadem	Wicker Tiara	0.2616	5931	-76	0	
+U	Nocturne	Wooden Buckler	0.2616	4224	-76	0	
+U	The Sunken Vessel	Knight Armour	0.2616	9920	-76	0	
+U	Stalwart Ode	Laminate Buckler	0.2616	4423	-76	0	
+U	Briskwrap	Rhoahide Coat	0.2581	9950	-76	0	
+U	Rearguard	Blunt Quiver	0.2409	6598	-78	0	
+U	Feathered Fortress	Crescent Targe	0.2409	6157	-78	0	
+U	The Eternal Spark	Crystal Focus	0.2409	3996	-78	0	
+U	Deidbell	Elite Greathelm	0.2409	4966	-78	0	
+U	Mageblood	Utility Belt	1.563e+05	3406	9	0	
+U	Headhunter	Heavy Belt	9.913e+04	290	-25	0	
+U	The Gnashing Sash	Wide Belt	9.428e+04	14	61	0	
+U	Kalandra's Touch	Ring	1.655e+04	331	9	0	
+U	Bursting Decay	Unset Ring	3442	41	100	0	
+U	Safrin's Resolve	Ring	1721	58	-17	0	
+U	Eshtera's Path	Ring	1721	111	-62	0	
+U	The Taming	Prismatic Ring	967.2	1046	79	0	
+U	Astramentis	Stellar Amulet	361.4	2882	23	0	
+U	Zaida's Longevity	Ring	344.2	126	-19	0	
+U	Waistgate	Runemastered Heavy Belt	151.1	51	-34	0	
+U	Original Sin	Amethyst Ring	138.6	969	28	0	
+U	Dream Fragments	Sapphire Ring	137.2	1066	122	0	
+U	Berek's Grip	Two-Stone Ring	97.03	4225	-37	0	
+U	Defiance of Destiny	Jade Amulet	83.16	6662	-55	0	
+U	Eventide Petals	Runemastered Veridical Chain	67.91	793	-36	0	
+U	Ventor's Gamble	Gold Ring	58.14	10000	1570	0	
+U	Xoph's Blood	Amber Amulet	55.45	6493	-64	0	
+U	Andvarius	Gold Ring	55.45	1793	259	0	
+U	Fireflower	Solar Amulet	55.45	4372	-28	0	
+U	Hinekora's Will	Stellar Amulet	55.45	423	80	0	
+U	Blackflame	Amethyst Ring	27.72	7599	-74	0	
+U	Yoke of Suffering	Bloodstone Amulet	27.72	10000	-85	0	
+U	Byrnabas	Wide Belt	27.72	5212	-10	0	
+U	Berek's Pass	Two-Stone Ring	27.72	3418	-10	0	
+U	Berek's Respite	Two-Stone Ring	27.72	3453	-10	0	
+U	Grip of Kulemak	Abyssal Signet	13.86	10000	498	0	
+U	Surefooted Sigil	Jade Amulet	13.86	3916	-10	0	
+U	Coward's Legacy	Mail Belt	13.86	5765	-70	0	
+U	Eventide Petals	Veridical Chain	13.86	5733	-55	0	
+U	Solerai's Radiance	Plate Belt	13.86	9934	-87	0	
+U	Fellflight	Stellar Amulet	8.791	4592	-43	0	
+U	The Pandemonius	Lapis Amulet	8.694	3426	-44	0	
+U	Strugglescream	Stellar Amulet	8.595	337	-44	0	
+U	Immaculate Adherence	Solar Amulet	7.621	963	-51	0	
+U	Carnage Heart	Amber Amulet	4.884	2872	-39	0	
+U	Snakepit	Pearl Ring	4.884	3459	-68	0	
+U	Hinekora's Sight	Stellar Amulet	4.884	8010	-68	0	
+U	Molten Tenet	Plate Belt	4.884	10000	-68	0	
+U	Shavronne's Satchel	Fine Belt	3.81	7033	-75	0	
+U	Serpent's Egg	Gold Amulet	3.81	4370	-74	0	
+U	Thief's Torment	Emerald Ring	2.929	2304	-16	0	
+U	Blackheart	Iron Ring	2.929	8476	-37	0	
+U	Choir of the Storm	Jade Amulet	2.929	2066	-13	0	
+U	Doedre's Damning	Lazuli Ring	2.929	2202	-81	0	
+U	Ryslatha's Coil	Ornate Belt	2.929	9442	-94	0	
+U	Belmund's Bandolier	Loaded Belt	2.929	4367	-35	0	
+U	Reins of the Lord	Scarlet Pendant	2.929	5832	-49	0	
+U	Prized Pain	Iron Ring	1.955	2758	-87	0	
+U	Seed of Cataclysm	Lazuli Ring	1.955	2323	69	0	
+U	Fixation of Yix	Stellar Amulet	1.955	10000	69	0	
+U	Levinstone	Topaz Ring	1.955	2128	-16	0	
+U	Ingenuity	Utility Belt	1.955	10000	-58	0	
+U	Veilpiercer	Amethyst Ring	1.955	2678	-16	0	
+U	Nighthowl	Lunar Amulet	1.955	3571	-16	0	
+U	Ming's Heart	Amethyst Ring	0.9775	8329	-16	0	
+U	Idol of Uldurn	Crimson Amulet	0.9775	2857	-16	0	
+U	Igniferis	Crimson Amulet	0.9775	9240	-16	0	
+U	Bijouborne	Double Belt	0.9775	5798	-58	0	
+U	Death Rush	Emerald Ring	0.9775	4999	-16	0	
+U	Vigilant View	Emerald Ring	0.9775	1775	-16	0	
+U	Darkness Enthroned	Fine Belt	0.9775	10000	-58	0	
+U	Perandus Seal	Gold Ring	0.9775	1689	-16	0	
+U	Waistgate	Heavy Belt	0.9775	8272	-58	0	
+U	Zerphi's Genesis	Heavy Belt	0.9775	2998	-16	0	
+U	Icefang Orbit	Iron Ring	0.9775	5387	-16	0	
+U	Venopuncture	Iron Ring	0.9775	5672	-16	0	
+U	Glowswarm	Lazuli Ring	0.9775	8979	-16	0	
+U	Keelhaul	Linen Belt	0.9775	10000	-16	0	
+U	Evergrasping Ring	Pearl Ring	0.9775	8662	-16	0	
+U	Heartbound Loop	Pearl Ring	0.9775	5359	-16	0	
+U	Goregirdle	Plate Belt	0.9775	2708	-58	0	
+U	Gifts from Above	Prismatic Ring	0.9775	6418	-16	0	
+U	Meginord's Girdle	Rawhide Belt	0.9775	10000	-16	0	
+U	Blistering Bond	Ruby Ring	0.9775	4327	-16	0	
+U	Cracklecreep	Ruby Ring	0.9775	9710	-79	0	
+U	Polcirkeln	Sapphire Ring	0.9775	10000	-16	0	
+U	Whisper of the Brotherhood	Sapphire Ring	0.9775	5480	-16	0	
+U	Call of the Brotherhood	Topaz Ring	0.9775	8248	-16	0	
+U	The Burrower	Topaz Ring	0.9775	4018	-16	0	
+U	Dreadroar	Bloodstone Amulet	0.9775	4414	-16	0	
+U	Vile Communion	Lapis Amulet	0.9775	960	-26	0	
+U	The Everlasting Gaze	Azure Amulet	0.9741	10000	-26	0	
+U	Revered Resin	Amber Amulet	0.9431	10000	-12	0	
+U	The Anvil	Bloodstone Amulet	0.9431	1712	-29	0	
+U	Eye of Chayula	Gold Amulet	0.9431	1173	-29	0	
+U	Ligurium Talisman	Lapis Amulet	0.9431	8721	-12	0	
+U	Stone of Lazhwar	Lapis Amulet	0.9431	7874	-12	0	
+U	Soul Tether	Long Belt	0.9431	7004	-12	0	
+U	Rondel of Fragility	Lunar Amulet	0.9431	8240	-12	0	
+U	Beacon of Azis	Solar Amulet	0.9431	8813	-19	0	
+U	Birthright Buckle	Wide Belt	0.9431	10000	-12	0	
+U	Cat O' Nine Tails	Utility Belt	0.9431	3325	-29	0	
+U	Midnight Braid	Linen Belt	0.9431	9075	-19	0	
+U	Bonemeld	Gold Amulet	0.9431	9975	-12	0	
+U	Siegebreaker	Ornate Belt	0.9431	10000	-12	0	
+U	Ungil's Harmony	Azure Amulet	0.2547	8294	-76	0	
+U	Umbilicus Immortalis	Rawhide Belt	0.2547	6899	-76	0	
+U	Cradle of Blood	Anemic Flask	598.9	3497	-57	0	
+U	Lavianga's Spirits	Gargantuan Mana Flask	320.3	1370	-42	0	
+U	Uhtred's Chalice	Transcendent Mana Flask	83.92	3275	-21	0	
+U	Melting Maelstrom	Ultimate Mana Flask	27.98	1204	-55	0	
+U	Olroth's Resolve	Ultimate Life Flask	13.99	932	-55	0	
+U	Opportunity	Ultimate Life Flask	9.028	7059	-41	0	
+U	Blood of the Warrior	Gargantuan Life Flask	2.007	7003	-14	0	
+U	Rite of Passage	Golden Charm	5.61e+04	349	21	0	
+U	The Fall of the Axe	Silver Charm	543.8	1338	-70	0	
+U	For Utopia	Stone Charm	171.5	446	-31	0	
+U	Nascent Hope	Thawing Charm	41.96	3341	-9	0	
+U	Forsaken Bangle	Amethyst Charm	13.99	2487	-55	0	
+U	Beira's Anguish	Dousing Charm	5.015	7765	-68	0	
+U	The Black Cat	Grounding Charm	5.015	1794	-68	0	
+U	Sanguis Heroum	Staunching Charm	3.91	4977	-75	0	
+U	Ngamahu's Chosen	Ruby Charm	2.007	3906	-14	0	
+U	Arakaali's Gift	Antidote Charm	1.002	7001	-57	0	
+U	Valako's Roar	Topaz Charm	1.002	9156	-14	0	
+U	Breath of the Mountains	Sapphire Charm	0.9775	7107	-16	0	
+U	Voices	Sapphire	1.504e+05	41	31	1	
+U	Grand Spectrum	Ruby	9638	70	56	0	
+U	Pale Sovereign's Demand	Diamond	9293	10000	77	0	
+U	Grand Spectrum	Sapphire	4819	86	56	0	
+U	Grand Spectrum	Emerald	1721	110	298	0	
+U	Against the Darkness	Time-Lost Diamond	1222	3319	76	0	
+U	Controlled Metamorphosis	Diamond	612.7	1817	561	0	
+U	Undying Hate	Timeless Jewel	475	5037	47	0	
+U	Megalomaniac	Diamond	344.2	10000	-50	1	
+U	Heart of the Well	Diamond	272	10000	18	0	
+U	Heroic Tragedy	Timeless Jewel	148.2	8737	37	0	
+U	The Adorned	Diamond	136	990	-12	1	
+U	Flesh Crucible	Diamond	68.01	4156	-10	1	
+U	From Nothing	Diamond	13.6	8539	-12	1	
+U	Prism of Belief	Diamond	0.9913	10000	-25	1	
+U	The Last Flame	Incense Relic	8.997e+05	29	102	0	
+U	The Desperate Alliance	Vase Relic	1033	1085	91	0	
+U	The Changing Seasons	Seal Relic	3.965	132	242	0	
+U	The Burden of Leadership	Tapestry Relic	1.983	555	71	0	
+U	The Peacemaker's Draught	Amphora Relic	1.714	617	30	0	
+U	The Grand Project	Irradiated Tablet	1903	3051	-18	0	
+U	Anoint in Blood	Irradiated Tablet	1377	385	-57	0	
+U	Visions of Paradise	Irradiated Tablet	857.1	1429	21	0	
+U	Unforeseen Consequences	Abyss Tablet	204	2095	-34	0	
+U	Freedom of Faith	Ritual Tablet	68.01	8081	-12	0	
+U	Season of the Hunt	Overseer Tablet	27.2	2215	76	0	
+U	Clear Skies	Delirium Tablet	9.913	7646	-36	0	
+U	Wraeclast Besieged	Breach Tablet	1.983	10000	-87	0	
+U	Cruel Hegemony	Overseer Tablet	1.983	4644	-76	0	
+U	Mastered Domain	Irradiated Tablet	1.983	10000	-66	0	
+U	Delirium Tablet	Delirium Tablet	108.8	10000	-46	0	Rare
+U	Overseer Tablet	Overseer Tablet	94.1	2	-91	0	Normal
+U	Ritual Tablet	Ritual Tablet	89.22	2716	-2	0	Normal
+U	Ritual Tablet	Ritual Tablet	81.61	10000	164	0	Rare
+U	Abyss Tablet	Abyss Tablet	79.3	1433	-27	0	Normal
+U	Abyss Tablet	Abyss Tablet	68.01	8724	-27	0	Magic
+U	Abyss Tablet	Abyss Tablet	68.01	10000	47	0	Rare
+U	Ritual Tablet	Ritual Tablet	64.43	10000	-16	0	Magic
+U	Delirium Tablet	Delirium Tablet	54.38	10000	-73	0	Magic
+U	Irradiated Tablet	Irradiated Tablet	54.38	6276	-5	0	Normal
+U	Irradiated Tablet	Irradiated Tablet	40.79	10000	32	0	Rare
+U	Irradiated Tablet	Irradiated Tablet	39.65	10000	-17	0	Magic
+U	Delirium Tablet	Delirium Tablet	34.7	5312	-84	0	Normal
+U	Breach Tablet	Breach Tablet	28.71	2900	-40	0	Normal
+U	Breach Tablet	Breach Tablet	27.2	10000	-43	0	Magic
+U	Breach Tablet	Breach Tablet	27.2	10000	-12	0	Rare
+U	Expedition Tablet	Expedition Tablet	22.8	10000	376	0	Magic
+U	Expedition Tablet	Expedition Tablet	19.83	6616	38	0	Normal
+U	Temple Tablet	Temple Tablet	18.01	3045	-25	0	Normal
+U	Overseer Tablet	Overseer Tablet	13.6	10000	-12	0	Magic
+U	Overseer Tablet	Overseer Tablet	13.6	10000	-12	0	Rare
+U	Temple Tablet	Temple Tablet	13.6	10000	-12	0	Rare
+U	Expedition Tablet	Expedition Tablet	13.6	10000	42	0	Rare
+U	Temple Tablet	Temple Tablet	9.913	10000	-36	0	Magic
