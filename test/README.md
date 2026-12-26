@@ -2,7 +2,7 @@
 
 For people helping to test. New things land here before the public version, and some may break.
 
-## [Download test version 1.45](https://github.com/ToxicNz/poe2-build-check/raw/main/test/PoE2-Build-Check-Test-1.45.zip)
+## [Download test version 1.46](https://github.com/ToxicNz/poe2-build-check/raw/main/test/PoE2-Build-Check-Test-1.46.zip)
 
 1. If you were sent a zip directly, use that one instead. It has everything this one does, plus the sound clips.
 2. Right-click the zip and choose **Extract All**, then run **PoE2-Build-Check-Test.exe**. Windows may warn you because it isn't signed: **More info**, then **Run anyway**, if you trust where you got it.
