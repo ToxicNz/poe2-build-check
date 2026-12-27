@@ -1,3 +1,3 @@
-version=3.5.1.0
-file=PoE2-Build-Check-Dev-3.5.1.zip
-sha256=7fa949b0a87dfc1043530601a5024f8efae2f341918b9bc672c937b2c43302b2
+version=3.5.2.0
+file=PoE2-Build-Check-Dev-3.5.2.zip
+sha256=5ed861e174b0d46a15b432cc87c7584b9af2b837feb3b89391322502cf467b2f
