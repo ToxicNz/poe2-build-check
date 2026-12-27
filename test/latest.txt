@@ -1,3 +1,3 @@
-version=4.1.0.0
-file=PoE2-Build-Check-Test-4.1.zip
-sha256=98a858574db8fc286fe48bdb88406ae8c37f5078859f6f3f315f83609ae94868
+version=4.2.0.0
+file=PoE2-Build-Check-Test-4.2.zip
+sha256=01860cf152d006a6d4e2ed1d3eacb0b8ce1b1589a805ebd66db6a074dd5667d2
