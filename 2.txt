@@ -1,0 +1,81 @@
+PRICES 1	Standard	2027-01-02T00:36:18Z	61.91
+C	Orb of Alchemy	0.8853	12.83	-41
+C	Exalted Orb	0.9998	330	-64
+C	Orb of Annulment	11.75	7.832	1075
+C	Artificer's Orb	0.6519	2.5	-55
+C	Chaos Orb	4.332	247.6	-28
+C	Orb of Chance	6.903	11.5	53
+C	Divine Orb	61.91	330	179
+C	Lesser Jeweller's Orb	0.1154	0.5	-18
+C	Regal Orb	0.2769	12	37
+C	Glassblower's Bauble	3.095	10.32	-14
+C	Perfect Jeweller's Orb	154.8	258.2	-37
+C	Armourer's Scrap	0.4	15.34	-43
+C	Arcanist's Etcher	0.25	0.9998	-19
+C	Orb of Augmentation	0.0303	0.1667	82
+C	Chance Shard	2	0.3333	-33
+C	Perfect Exalted Orb	6	0.9998	0
+C	Gemcutter's Prism	5	21.67	400
+C	Greater Chaos Orb	100.3	16.67	1900
+C	Greater Jeweller's Orb	4.417	8.835	8
+C	Vaal Orb	2.063	5.5	106
+C	Blacksmith's Whetstone	0.4456	15	4
+C	Preserved Jawbone	8.253	5.5	-7
+C	Gnawed Collarbone	4.332	1.444	0
+C	Gnawed Rib	9.998	1.667	176
+C	Preserved Collarbone	5.5	1.833	10
+C	Preserved Rib	30.95	10.32	50
+C	Uncut Skill Gem (Level 15)	0.25	0.5	-17
+C	Uncut Skill Gem (Level 16)	0.2	0.1667	-41
+C	Uncut Skill Gem (Level 17)	0.7058	2	-29
+C	Uncut Skill Gem (Level 18)	2	0.6668	0
+C	Uncut Skill Gem (Level 2)	0.5	0.1667	0
+C	Uncut Skill Gem (Level 3)	0.3333	0.1667	0
+C	Uncut Spirit Gem (Level 13)	0.9998	0.1667	0
+C	Uncut Spirit Gem (Level 14)	3	0.9998	-25
+C	Uncut Spirit Gem (Level 16)	1.75	1.167	75
+C	Uncut Spirit Gem (Level 17)	4	2	0
+C	Uncut Support Gem (Level 1)	0.8463	1.833	238
+C	Uncut Support Gem (Level 4)	0.5	0.3333	-76
+C	Uncut Support Gem (Level 5)	0.5946	3.667	-41
+C	Tawhoa's Tending	9.998	1.667	-33
+C	Vorana's Siege	1548	258.2	2400
+C	Perfect Essence of Battle	185.7	61.91	50
+C	Greater Essence of Abrasion	9.998	1.667	900
+C	Greater Essence of Electricity	0.9998	0.1667	0
+C	Greater Essence of Grounding	4	0.6668	300
+C	Greater Essence of Haste	9.002	3	12
+C	Greater Essence of Insulation	0.9998	0.8333	-82
+C	Greater Essence of Thawing	0.9998	0.1667	0
+C	Quipolatl's Soul Core of Flow	20	3.333	0
+C	Soul Core of Citaqualotl	3.5	1.167	-63
+C	Soul Core of Tacati	5	1.667	-74
+C	Cat Idol	61.91	10.32	0
+C	Idol of the Martyr	5	0.8333	0
+C	Desert Rune	2	0.6668	41
+C	Countess Seske's Rune of Archery	185.7	30.95	0
+C	Greater Adept Rune	3	0.5	-40
+C	Greater Desert Rune	0.9998	0.1667	0
+C	Greater Robust Rune	3	0.5	50
+C	Greater Body Rune	2.75	1.833	38
+C	Greater Glacial Rune	2.333	1.167	56
+C	Greater Iron Rune	5	0.8333	67
+C	Greater Mind Rune	0.9998	0.1667	-67
+C	Greater Resolve Rune	0.9998	0.1667	-45
+C	Greater Stone Rune	0.9998	0.3333	0
+C	Greater Storm Rune	3	1.5	200
+C	Hedgewitch Assandra's Rune of Wisdom	61.91	10.32	-67
+C	Lesser Glacial Rune	0.9998	0.1667	-67
+C	Rune of Renown	61.91	10.32	0
+C	Saqawal's Rune of the Sky	50	8.333	0
+C	Omen of Abyssal Echoes	309.5	51.59	50
+C	Omen of Sinistral Necromancy	9.998	3.333	-33
+C	Omen of Amelioration	15	2.5	0
+C	Omen of Resurgence	5	4.167	67
+C	Liquid Disgust	0.9998	0.1667	-93
+C	Liquid Envy	30	5	0
+C	Breachstone	123.8	20.63	0
+C	Esh's Catalyst	13.27	30.95	0
+C	Reaver Catalyst	20.63	10.32	0
+C	Medved's Crest of the Circle	61.91	10.32	-50
+C	Verisium	0.005	0.9998	-34

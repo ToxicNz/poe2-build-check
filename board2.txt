@@ -1,0 +1,211 @@
+BOARD 1	Standard	2027-01-02T19:00:00Z	54.286	3.1562
+Exalted Orb	Orbs	Art/2DItems/Currency/CurrencyAddModToRare	1	1.15e+04	1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+Divine Orb	Orbs	Art/2DItems/Currency/CurrencyModValues	54.29	8715	23.42,22.61,24.13,24.9,24.91,24.28,25.29,27.98,29.92,32.17,37.08,34.52,37.38,42.38,40.55,46.74,50.13,60.6,71,50.65,41.01,49.88,53.53,45.72,60.5,54.55,23.71,56
+Chaos Orb	Orbs	Art/2DItems/Currency/CurrencyRerollRare	3.156	5373	2.182,1.571,2.291,0.4501,2.052,1.03,2.417,2.623,1.986,2.507,0.2959,3.633,4.449,1.704,3.165,2.261,3.397,1.046,2.653,3.649,3.252,4.213,3.87,4.479,4.228,3.36,5.012,2.571
+Perfect Jeweller's Orb	Orbs	Art/2DItems/Currency/CurrencyRerollSocketNumbers03	200	4517	131.7,92.53,88.4,107.6,122.1,43.34,125.8,115.1,137.4,139,103.3,72.2,,45,49.62,253.3,76.68,,92.58,166,261.6,331.5,167.9,236,204,201.6,151.5,159.1
+Greater Inspiration Rune	Runes	Art/2DItems/Currency/Runes/ManaRecoveryRuneTier2	950.4	1901	,,,,,,,,,,2,,,,,,,,,,3,,,,,,950.4,
+Uncut Skill Gem (Level 20)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	780	1788	,,,69.69,237.8,,,325.4,,,440,,,,,,,,,1170,654,,,,,1008,780,
+Orb of Chance	Orbs	Art/2DItems/Currency/CurrencyUpgradeToUnique	9	1493	10.39,7.431,4.778,4.317,2,5.5,10.52,5.444,3.83,13.32,10.52,8.083,9.667,4.176,15.67,7.947,18.93,27.22,26.16,4.091,8.239,26.06,17.29,7.249,25.5,10,25.25,8
+Vorana's Siege	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/VoranasSiege	234	1388	,,23.91,,,,,,137.1,,,,,,,,,,,234,,,,,1388,,,
+Greater Jeweller's Orb	Orbs	Art/2DItems/Currency/CurrencyRerollSocketNumbers02	5.25	977.4	11.72,11.22,9.5,3.375,8.083,9.455,9.688,5.759,6.4,9.917,6.75,6.136,9.02,6.905,4.355,4.838,6.579,8.353,8.32,7.238,6.878,4.625,4.778,4.947,4.667,4.25,6,5.25
+Gemcutter's Prism	Orbs	Art/2DItems/Currency/CurrencyGemQuality	4	722.4	5,,,4.5,2.833,4.278,4,3.2,3.4,3.353,4.185,13.44,7.612,3.857,2.8,4.364,5,6.211,3,4.125,2.167,4,3.078,5,5,3.333,3.714,4
+Omen of Whittling	Omens	Art/2DItems/Currency/Omens/VoodooOmens1Dark	280	582.5	,,,,,,,,,1520,132,,,,,,,,180,,,1742,250,,,,,280
+Vaal Orb	Orbs	Art/2DItems/Currency/CurrencyVaal	2.86	566.8	1.096,3.28,1.286,1,,,1,2.742,2,1.17,1.047,1.054,1.667,1.435,1.139,1.044,2.079,1,1.314,2,2.86,2,2.235,3.169,2,2.88,3.121,1.193
+Perfect Essence of Battle	Essences	Art/2DItems/Currency/Essence/AttackEssencePerfect	166.5	541.5	,,,40,,51.12,,,,,,,,,,,59.5,58,,174,174,,,,166.5,,,
+Soul Core of Tacati	Soul cores	Art/2DItems/Currency/SoulCores/GreaterSoulCoreChaos	57.86	530.2	15,20,6.667,12.5,18,,17,16.33,11.45,,,27.89,1,17,25,98.5,10,128,,63,102.8,57,4,57.86,4,1,5,3
+Preserved Rib	Abyss bones	Art/2DItems/Currency/Abyss/PreservedRibs	15.27	527.7	,,4.333,,3.75,5,5,,5,3.75,7.308,2,7.667,,3.667,,,19.17,18.04,13.42,,4,,4,25.5,15.27,4,4
+Armourer's Scrap	Orbs	Art/2DItems/Currency/CurrencyArmourQuality	0.9198	452.6	0.06579,0.1786,0.7104,0.3876,0.2955,0.2195,0.5497,0.7273,0.5952,0.68,1,1,0.5446,1,0.2954,0.6455,0.3788,0.228,0.9198,1.084,1.115,0.25,0.2547,1.114,0.3125,0.1667,0.1333,1.5
+Blacksmith's Whetstone	Orbs	Art/2DItems/Currency/CurrencyWeaponQuality	0.4944	399	0.9412,0.7647,0.2609,0.3241,0.3077,0.2069,0.209,0.1871,0.3235,0.4643,0.4857,0.3105,0.4444,0.5679,0.3059,0.3541,0.5,0.4231,0.4944,0.3596,0.4,0.463,0.625,0.6111,0.531,0.5,0.4651,0.5
+Betrayal of Aldur	Runes	Art/2DItems/Currency/Expedition2/ElementalConversionRuneChaos	193.5	358	,,,,,,,,,,,,,,,,,,,,,,,193.5,,,,358
+Soul Core of Jiquani	Soul cores	Art/2DItems/Currency/SoulCores/GreaterSoulCoreLife	122.5	336	,,,,,,,,,34.75,,,,,44,,,10,122.5,,,,,129,,336,,
+Ailith's Chimes	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/Monastic	50	321.4	,,,,,,,,,,,,,,,,,,,,25,,60,,,,,50
+Omen of Abyssal Echoes	Omens	Art/2DItems/Currency/Omens/OmenOnAbyssRerollOptions	99	278	101.6,10,47.82,49.85,,,75,85.8,,,150,,123.6,166.5,,137,10.5,99,123.5,,146.9,70.5,130,113.1,11,,50,50
+Greater Exalted Orb	Orbs	Art/2DItems/Currency/CurrencyAddModToRare	3.878	275.8	,,2.5,2.919,,,,,13.9,,,,8,8.25,5.75,,59.5,,,,,,,,,60,50.5,3.878
+Greater Iron Rune	Runes	Art/2DItems/Currency/Runes/EnhanceRuneTier2	6.72	272	2.857,2,,2,,1,2.5,5,2.857,4.25,1,,0.75,3,2,1,1.6,1,,9.133,3,32.33,2,2,5,6.72,4,9.048
+Orb of Alchemy	Orbs	Art/2DItems/Currency/CurrencyUpgradeToRare	1.001	267	,,2.5,0.5,,0.2857,0.5,0.2703,0.4167,,0.3,0.3253,0.1667,0.8182,1.882,0.4916,0.1,1.722,0.1364,0.5,0.5247,2.214,1.001,1.653,0.875,1,0.8947,1.325
+Countess Seske's Rune of Archery	Runes	Art/2DItems/Currency/Runes/NewRune14	56	233.3	,,,,,,,,,,10,,,,,,,,,,,,,,177.3,,,56
+Esh's Catalyst	Catalysts	Art/2DItems/Currency/Breach/BreachCatalystLightning	15.86	222	,,,,,,,,,,,,,,,,5,,,,,,,,15.86,,,
+Vaal Cultivation Orb	Orbs	Art/2DItems/Currency/IncursionCraftingOrbs/IncursionHistoricVaalOrb	51	221.3	,,,,,,,,,,,,,,,,,,,,,,,,51,50.5,,54.29
+Perfect Chaos Orb	Orbs	Art/2DItems/Currency/CurrencyRerollRare	101	207	,,,,,,82,,,,,,86,,10,,,,,,,,,,,101,,
+Preserved Jawbone	Abyss bones	Art/2DItems/Currency/Abyss/PreservedJawbone	4.34	185	,7,7.75,3.5,5.667,7.714,12.4,,7.2,5,3.5,5,4.667,3,5,5,4.333,5,5,5,5,4,4,4.34,5,12,7,12
+Orb of Annulment	Orbs	Art/2DItems/Currency/AnnullOrb	24.22	168.7	13.27,5.15,,6.564,21,23.59,4.667,,22.86,2,19.75,2,25,20,2.75,10.8,4,10.11,6,4,39.52,4,46.17,24.22,4,4,2,4
+Omen of Light	Omens	Art/2DItems/Currency/Omens/OmenOnAnnulRemoveAbyssMod	322.5	168	,,,,,,,410.7,,,187.5,,,,,436.9,,315,612.9,,,,,322.5,,,,168
+Uncut Support Gem (Level 5)	Uncut gems	Art/2DItems/Gems/UncutSupportGem	0.7778	135.7	1,1,1,1,1.385,1.562,1,1,2.286,0.8,1.25,0.4091,0.6585,1.05,1,0.9524,1,0.6818,0.6129,0.7778,0.9,0.5625,1,2.633,0.7778,0.5,1,2
+Vorana's Crest of the Scythe	Verisium	Art/2DItems/Currency/Expedition2/VoranaCrest	3	121.3	,,,1,5,3,82,1,3,,8,,2,42.92,,91.36,,1,,120.3,,,,3,,,,2
+Glassblower's Bauble	Orbs	Art/2DItems/Currency/CurrencyFlaskQuality	2.85	121	2,,2,,0.5,,,1,,1,1,,,,,,,1.333,,1,3.217,2.85,,,3.7,1.5,1.5,1
+Uncut Skill Gem (Level 19)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	75.75	120	30,30,20,,,,,,18,,,4,30,,,98.5,93.86,2,75.75,,,,,129.3,,,9,9
+Omen of Dextral Necromancy	Omens	Art/2DItems/Currency/Omens/OmenOnAbyssAddSuffixes	11.75	119.7	,10,,,,,,12,10,,10.5,,,2,,10,,,8,11.75,,,,,,10,16.67,19.89
+Hedgewitch Assandra's Rune of Wisdom	Runes	Art/2DItems/Currency/Runes/NewRune1	56.71	117.4	,,,78,75.86,,,,96.5,,,,,,,,,,,60.17,,,,,56.71,,,1
+Medved's Crest of the Circle	Verisium	Art/2DItems/Currency/Expedition2/UhtredCrest	16	116	3,2,,4.4,,3,,,,,33,2,,3,44.12,43.33,,57.5,,,22.33,,,2,74,5,,3
+Breachstone	Keys and fragments	Art/2DItems/Currency/Breach/Breachstone	113.4	113.4	,,,,,,,,30,,,,,,,,,,,,,,,,113.4,,,
+Bhatair's Vengeance	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/ShatteredFang	55.67	111.3	,,,,,,,,,,,5,,,,50.67,,,,,,,,,,,,55.67
+Verisium	Verisium	Art/2DItems/Currency/Expedition2/RefinedVerisium	0.00625	110.2	,,,,,,0.01,0.008333,,,0.004225,0.01071,0.04186,0.02619,0.00525,0.006111,,0.006211,0.006207,0.01382,0.006224,0.00625,0.004128,0.006728,0.005,0.01786,0.02,0.005
+Masterwork Rune	Runes	Art/2DItems/Currency/Expedition2/UpgradeRune	54.29	108.6	75.95,,,,,,,,,,,333.3,,,100,,,,6,,55.5,,,226.7,,,,54.29
+Greater Storm Rune	Runes	Art/2DItems/Currency/Runes/LightningRuneTier2	1.667	105.7	,,1.667,0.375,0.8462,0.4,,1,,1,1,1,,,1,1.5,4,0.5,1.333,3,,,,1.667,3,1,3.667,1.75
+Regal Orb	Orbs	Art/2DItems/Currency/CurrencyUpgradeMagicToRare	0.2544	101	0.25,0.25,0.3265,0.6826,0.1738,0.025,1.75,0.04263,0.2072,0.4167,0.1923,0.2056,0.06667,0.04,0.0559,0.148,0.3162,0.6857,0.05,0.06667,0.06701,0.1067,0.1009,0.7118,0.2544,,0.1705,0.1
+Saqawal's Rune of the Sky	Runes	Art/2DItems/Currency/Runes/NewRune2	50	100	,,,,,,,28.2,,,,,,,,50,,,,,,,50,,50,,50,
+Greater Chaos Orb	Orbs	Art/2DItems/Currency/CurrencyRerollRare	5	100	,,,,8,,8,,,,,,,,6,,,5,,,,,,,100,,,
+Uhtred's Crest of the Chalice	Verisium	Art/2DItems/Currency/Expedition2/MedvedCrest	57.5	100	,,4,,,,3,,,,,5,,5,,49.25,,57.5,,,,,,,,,,100
+Farrul's Rune of the Hunt	Runes	Art/2DItems/Currency/Runes/NewRune9	20	100	,,,,,,,,,,,,,,10,15,,,,,,,15,20,,,50,50
+Tul's Catalyst	Catalysts	Art/2DItems/Currency/Breach/BreachCatalystCold	33.33	100	,,,,,,,,,,,,,,,2,5,,,,,,,,,,,33.33
+Reaver Catalyst	Catalysts	Art/2DItems/Currency/Breach/BreachCatalystAttack	12	91.1	,,,,,,,,,,,,,,,,,,,,,,,,19.7,10,,
+Romira's Requital	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/LineageRomira	1	85	,,,,,,,15,10,,,,,,1,,,,,,,,,,,84,,1
+Daresso's Passion	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/LineageDaresso	8	84	,,,,,,,,,10,,,9,,10,,,,,8,,10,53.75,4.5,,84,,
+Preserved Collarbone	Abyss bones	Art/2DItems/Currency/Abyss/PreservedCalvicle	4.333	82	,20,,7,,,,5,,5,4.286,,3,,,5,,61.17,,3.333,4,,53.75,25.13,5.5,4.333,2,1
+Omen of Amelioration	Omens	Art/2DItems/Currency/Omens/VoodooOmens3Blue	15	80	,15,,,,,,15,,,,15,,,,,,15,,,15,,,,15,,,11.67
+Twilight Reliquary Key	Keys and fragments	Art/2DItems/Maps/TwilightOrderReliquaryKeyWorld	70.4	70.4	,,,14,,,,,,,,,,,,,,,25,120.7,,,,,,,70.4,
+Rune of Renown	Runes	Art/2DItems/Currency/Expedition2/EarlyMythicRune5	13	64	,,,,1,,,,,,,,,,,,13,,,,,,,,64,,,
+Cat Idol	Idols	Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableCat	64	64	,,,,,,,,,,,,,,,,,,,,,,,,64,,,
+Uncut Skill Gem (Level 18)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	2	63	2,,6.518,1.267,2,,2,2,2,2,2,1,,1,1,1.025,1,2,8.75,2.333,1.75,,1,1,2,,2,2
+Chilling Flux	Verisium	Art/2DItems/Currency/Expedition2/ArcaneFluxCold	54.29	54.29	,,,,,,,,,,,,,,,,,,,,,,,,,,,54.29
+Artificer's Orb	Orbs	Art/2DItems/Currency/CurrencyAddEquipmentSocket	0.5882	52.83	1.643,2.25,1.605,0.3871,0.3571,1.75,0.5,0.6522,2.118,0.7692,1,1,2.597,2,1.667,1.179,0.1364,0.4265,0.3485,0.3333,0.5,0.7778,0.5882,2.186,0.6667,0.6667,0.6667,0.6667
+Soul Core of Citaqualotl	Soul cores	Art/2DItems/Currency/SoulCores/GreaterSoulCoreElementalResist	45	52	,22,24.24,18,1,,,,32.17,,,,,,,,,,,88,65.4,10,,,2,,45,
+Uncut Spirit Gem (Level 18)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	10	50	,,5,,,,,27,,,,2,,2,1.667,1.5,,,,,1,,,,,,10,10
+Uncut Spirit Gem (Level 19)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	20	48	25,,,,30,15,,,,26.5,,,20,41.62,,,,14,,15,19,20,20,24,,24,,24
+Gnawed Rib	Abyss bones	Art/2DItems/Currency/Abyss/GnawedRibs	2	46.8	5,5,,,,,3,,5,5,,,,,1,3,,,,1,2,,5,,2,,1,10
+Omen of Resurgence	Omens	Art/2DItems/Currency/Omens/VoodooOmens2Blue	5	44	,3,,3,,3,,,3,,3,6.6,,7,,,,,,,,,,4.5,5,,6,3
+Greater Glacial Rune	Runes	Art/2DItems/Currency/Runes/ColdRuneTier2	2	41	2,,,1,,,,,1,,,,1,1,1,3,1,,1,2.333,2,,,,1,2,1,30
+Dominus' Grasp	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/LineageMercy	20	40	,,,,,,,,,23,,,43,190,,101,,,,20,,,20,,,,,20
+Uruk's Smelting	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/LineageArmourBreak	40	40	120.7,,,1,,,,,,10,,,,,,,,,50,,,,,,,,,40
+Omen of Greater Exaltation	Omens	Art/2DItems/Currency/Omens/VoodooOmens1Yellow	10	36.86	,,,,,,,,,,2,,,1,,,,,,,,,,,,,6.857,10
+Omen of Sinistral Necromancy	Omens	Art/2DItems/Currency/Omens/OmenOnAbyssAddPrefixes	6.094	36.09	,1,1,,1,,,8,,,3.333,,,,,35,,,2,,,,,,10,10,,6.094
+Greater Essence of Haste	Essences	Art/2DItems/Currency/Essence/GreaterSpeedEssence	9	36	,,,8,,,,8,,,,,,,,,,,,,,,,,9,,,9
+Liquid Envy	Emotions	Art/2DItems/Currency/DistilledEmotions/DistilledEnvy	5	35	,,,,,,,,,,,,,,,,,,,,,,,,30,,,5
+Greater Essence of Electricity	Essences	Art/2DItems/Currency/Essence/GreaterLightningEssence	1.667	27	,,,1.333,1,,,,1,4,2.667,,,,,,,,1.667,1,,,,1,1,,20,3
+Rune of the Blossom	Runes	Art/2DItems/Currency/Expedition2/EarlyMythicRune9	9	24	,,,,,1,25,,,,,12,,,,,5.444,,,,,,,,,15,,9
+Greater Resolve Rune	Runes	Art/2DItems/Currency/Runes/IntRuneTier3	1	21	,,,,,,,,,,,,,3,,,,,,,,,,,1,,,
+Arcanist's Etcher	Orbs	Art/2DItems/Currency/CurrencyWeaponMagicQuality	0.2	21	,,0.2,0.375,0.3903,0.1304,,0.6667,0.5,0.08333,0.5,,0.2,0.25,3.8,0.3571,0.1667,0.1667,0.1,0.1111,0.2679,0.3333,0.25,,0.25,0.25,0.2,0.1429
+Uncut Skill Gem (Level 17)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	0.25	19	0.3333,1,1.4,0.7778,1,,1,1,1.375,1,1,0.25,0.25,0.25,,0.3158,0.1667,0.25,0.1667,0.2222,0.25,0.3333,0.5,0.5625,0.6667,,0.5714,0.2
+Rune of the Hunt	Runes	Art/2DItems/Currency/Expedition2/EarlyMythicRune2	18	18	,,,,,,,,27.43,,,,,,,,,,,,,,,,,18,,
+Lesser Jeweller's Orb	Orbs	Art/2DItems/Currency/CurrencyRerollSocketNumbers01	0.125	17.85	0.1364,0.1154,0.1667,0.2053,0.4167,0.3043,0.125,0.5,0.4167,0.08696,0.2,0.2,0.2857,0.3333,0.2222,0.1,0.1786,0.2,0.3127,0.1538,0.1667,0.1429,0.1429,0.125,0.125,0.125,0.125,0.1429
+Greater Essence of Insulation	Essences	Art/2DItems/Currency/Essence/GreaterFireResistanceEssence	1	15	,,,,,,,,,,,,,,,,,,,,,,10,,1,,10,
+Greater Essence of Seeking	Essences	Art/2DItems/Currency/Essence/GreaterCriticalEssence	7.5	15	,,,,,,,,,,,,20,,,,,,,,,,,,7.5,,,
+Idol of Egrin	Idols	Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableCatSpecial	15	15	,,,,,,,,,,,,,,,,,,,,,,,,,,,15
+Uncut Spirit Gem (Level 14)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	5	14.4	,,,0.5,,,,,,2,,5.5,1,,1,0.6667,,32.5,59.4,1,,,9,5,1,2.4,,3
+Diluted Liquid Guilt	Emotions	Art/2DItems/Currency/DistilledEmotions/DilutedDistilledGuilt	2	14	,,,2,2,,,2,2,,,,,2,2,,,,,,,2,,,,2,,2
+Greater Desert Rune	Runes	Art/2DItems/Currency/Runes/FireRuneTier2	0.6667	13	2,2,2,1,1,,,1,,,1,,1,,,2,1.333,,2.2,0.6667,,,,1,0.2,1,0.5,2
+Greater Body Rune	Runes	Art/2DItems/Currency/Runes/LifeRuneTier2	1	13	,,,1,,1,,,,,,,,,1,1,1,,,1,3,,3,,3,1,,
+Uncut Spirit Gem (Level 17)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	1	12	,,5,25,,,,27,,,,1,,,,,,22.33,,1,0.2,,,,4,,,
+Uncut Support Gem (Level 1)	Uncut gems	Art/2DItems/Gems/UncutSupportGem	1	11	,,,,,,,,,,,,,,,,,,0.25,,,,,,1,,,
+Gnawed Collarbone	Abyss bones	Art/2DItems/Currency/Abyss/GnawedClavicle	1	10.47	,,3,,,,,,,,1,1,,,,,30,1,1,1,,,,,2,1,,1
+Uncut Spirit Gem (Level 16)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	1.333	10.1	,,,5,,,,,,4,,,,,1,,,,,,0.25,,,,1.333,,,
+Greater Essence of Abrasion	Essences	Art/2DItems/Currency/Essence/GreaterPhysicalEssence	17.67	10	,,23.91,13,,,10,10,,4,22.25,8,12,2,10,,,19,17.67,,,4,4,4,10,,,
+Uncut Spirit Gem (Level 12)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	1	10	,,,,,,,,5,,1,,,,,,0.5,,1,1,,,1,,,,,10
+Omen of Dextral Exaltation	Omens	Art/2DItems/Currency/Omens/VoodooOmens3Yellow	3	10	,,,,1,,,,,,,,,2,,,,3,,,,,,,,10,,
+Warding Rune of Hollowing	Runes	Art/2DItems/Currency/Expedition2/RunicWard24	10	10	,,,,,,,,,,,,,,,,,,,,,,,,,,,10
+Tawhoa's Tending	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/Tukohama	10	10	,,,,,,,,,,,,,,,,,15,,,,,,,10,,,
+Greater Essence of Flames	Essences	Art/2DItems/Currency/Essence/GreaterFireEssence	1	10	,,,,,,,,,,,,,,,,,,,,,,,1,,10,,
+Greater Orb of Transmutation	Orbs	Art/2DItems/Currency/CurrencyUpgradeToMagic	0.25	8	,,,,,,,,,,,,,,,,,,0.25,,,,,0.25,,,0.25,5
+Diluted Liquid Ire	Emotions	Art/2DItems/Currency/DistilledEmotions/DilutedDistilledIre	1	8	,,,1,,,,,1,,,,1,1,,1,1,,,,,1,,,1,,,1
+Gnawed Jawbone	Abyss bones	Art/2DItems/Currency/Abyss/GnawedJawbone	2.125	6	,,,,,,,10,,,1,5,5,,,2.25,,2.125,3,,0.5,,1,1,,1,,
+Uncut Support Gem (Level 4)	Uncut gems	Art/2DItems/Gems/UncutSupportGem	1	6	,4,2.111,5.2,1,,1,,1,0.6,1,1,4,,,0.125,,7,,5,,,7,,0.3333,,1,1
+Desert Rune	Runes	Art/2DItems/Currency/Runes/FireRune	2	6	,0.5,,,,,,,,,,,,,,,,1,,,,,,2,2,,2,
+Vilenta's Propulsion	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/LineageVilenta	14	6	,,,10,,,,4,,,,,,,,,,14,,15,,,,64.67,,5,,1
+Kulemak's Invitation	Keys and fragments	Art/2DItems/Currency/KulemaksInvitation	6	6	,,,,,2,,,,,,,,,,,,,,,,,,,,,,6
+Liquid Paranoia	Emotions	Art/2DItems/Currency/DistilledEmotions/DistilledParanoia	3	6	,,,,,,,,,,,6,6,,,,,,,,,,,,,,,3
+Uncut Skill Gem (Level 15)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	0.25	5	,,,0.375,0.25,,,,0.24,0.1429,0.1667,,0.2,,0.2,0.25,,0.25,,,,,3,,0.25,0.25,,0.5
+Soul Core of Opiloti	Soul cores	Art/2DItems/Currency/SoulCores/GreaterSoulCorePhysical	1	5	2,2.5,,,,4,,,,,,3.25,3,3,3,,,,,,,,,1,,5,,
+Greater Regal Orb	Orbs	Art/2DItems/Currency/CurrencyUpgradeMagicToRare	5	5	,,14.5,,,,3,,,,,,10,1,,,,,,,,,,,,,5,
+Greater Robust Rune	Runes	Art/2DItems/Currency/Runes/StrengthRuneTier3	3	5	,2,,,3,,,,,,,,1,,,,1,,,1,,3,3,,3,,,1
+Liquid Disgust	Emotions	Art/2DItems/Currency/DistilledEmotions/DistilledDisgust	4	5	15,,,7,,,,,,,,,25,,,,35,,,,,,,,1,,,4
+Omen of Putrefaction	Omens	Art/2DItems/Currency/Omens/OmenOnAbyssVeilAllAndCorrupt	4	5	,,,,10,,,,,,,,,,,,,,4,,,,50,,,5,,
+Chance Shard	Orbs	Art/2DItems/Currency/CurrencyUpgradeToUniqueShard	2	5	,,,,,,,,,,,,,,,,,,,,,1,5,,2,,,3
+Essence of the Infinite	Essences	Art/2DItems/Currency/Essence/AttributeEssence	5	5	,,,,,,,,,,,,,,,,,,,,,,,,,5,,
+Essence of Ruin	Essences	Art/2DItems/Currency/Essence/ChaosEssence	5	5	,,,,,,,,,,,,,,,,,,,,,,,,,5,,
+Essence of Seeking	Essences	Art/2DItems/Currency/Essence/CriticalEssence	5	5	,,,,,,,,,,,,,,,,,,,,,,,,,,,5
+Greater Adept Rune	Runes	Art/2DItems/Currency/Runes/DexRuneTier3	1.667	4	,,,,,,,,,,,,,,,,1,,,,,,,1.667,3,1,,
+Uncut Spirit Gem (Level 13)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	1	4	,,,,,,,,,,1.5,2,,,,1,1,1,1,,1,1,1,5,1,1,,1
+Uncut Spirit Gem (Level 6)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	4	4	1,,,,,,,,,,,,,,,1,,,,,,,,,,,,4
+Lesser Essence of Enhancement	Essences	Art/2DItems/Currency/Essence/DefencesEssenceLesser	1	4	,,,,,,,,,,,,,,,,,,,,,,,,,,1,
+Greater Essence of Grounding	Essences	Art/2DItems/Currency/Essence/GreaterLightningResistanceEssence	4	4	,,,,,,,28.2,,,,,,,,1,,,,,,,5,,4,,,
+Breach Splinter	Keys and fragments	Art/2DItems/Currency/Breach/BreachstoneSplinter	0.2	4	,,,,,,,,,,,,,0.2,,0.2,,0.2,0.2,0.2,0.2,,,,,,0.16,
+Orb of Augmentation	Orbs	Art/2DItems/Currency/CurrencyAddModToMagic	0.01772	3	,,,,0.01786,0.01818,,,,,,0.01,,0.01667,,0.01667,0.01772,0.02,,0.01653,,,,0.02,0.0303,,0.01,0.02
+Uncut Skill Gem (Level 16)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	0.1667	3	,0.4286,,0.3333,1,,,0.3611,0.3636,1.196,0.5,,0.2,,0.1667,0.1667,0.1667,0.1,,0.1667,0.1667,0.5,0.3333,,0.2,,,0.2
+Greater Mind Rune	Runes	Art/2DItems/Currency/Runes/ManaRuneTier2	1	3	,,,,,,,,,2,,,,,,,1,,,,,,,,1,,,
+Omen of the Ancients	Omens	Art/2DItems/Currency/Omens/OmenOnChanceAncientOrb	6	3	,,,,,,,,6,,2,21.17,6,2,2,,6,2,2,,,,,,,,,3
+Omen of the Blackblooded	Omens	Art/2DItems/Currency/Omens/OmenOnAbyssGuarenteedLichTypeMod3	8.25	2.571	,,,,,,,,,,,,,,,,,8.25,,,,,,,,,,2.571
+Iron Rune	Runes	Art/2DItems/Currency/Runes/EnhanceRune	1	2	,,1,,,,,,,,,,,,,,,3,,,0.5,,,,,,,1
+Uncut Support Gem (Level 3)	Uncut gems	Art/2DItems/Gems/UncutSupportGem	1	2	2,,,,,1,,3,,,0.2857,,,,3,4,,,4,,1,,1,,,,,1
+Uncut Skill Gem (Level 14)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	0.1	2	,,,,,,,0.1111,,0.1,,,,,,,0.1,1,0.1,,,,0.1,,,0.1,,0.5
+Uncut Spirit Gem (Level 8)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	2	2	,,,,,,1,,,,1,,,,,,,,,,,,,,,2,,
+Greater Stone Rune	Runes	Art/2DItems/Currency/Runes/StunRuneTier2	1	2	,,,,,,,,,,,,,,,,,,,,,,,1,1,,,
+Perfect Essence of Abrasion	Essences	Art/2DItems/Currency/Essence/PhysicalEssencePerfect	1	2	,,,,,,,,,,,,,215,,,,,,,,,,,,,,1
+Scroll of Wisdom	Orbs	Art/2DItems/Currency/CurrencyIdentification	0.005935	2	,,,,,,,,,,,,,,,,0.0125,,,0.1094,,,,,,,,0.005935
+Perfect Orb of Transmutation	Orbs	Art/2DItems/Currency/CurrencyUpgradeToMagic	1	2	,,,,,,,,,,,,,,,,,,25,,,,,,,,,1
+Ancient Rune of the Horde	Runes	Art/2DItems/Currency/Expedition2/EndgameRune10	2	2	,,,,,,,,,,,,,,,,,,,,,,,,,,,2
+Uncut Skill Gem (Level 13)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	0.9375	1.219	,,,,,0.3333,,0.3333,0.3333,0.6667,,0.5,1,0.2,,,0.9375,,1,0.4,,1,,,,,,0.2437
+Storm Rune	Runes	Art/2DItems/Currency/Runes/LightningRune	1	1	,,,,,,,,,,,,,,,1,,,1,,1,,,,,,,1
+Lesser Glacial Rune	Runes	Art/2DItems/Currency/Runes/ColdRuneTier1	1	1	3,,3,,,,,,,,,,,,,,,,,1,,1,1,,1,,,
+Resolve Rune	Runes	Art/2DItems/Currency/Runes/IntRune	1	1	,,,,,1,,1,,,,,,,,,,,,1,,,,,,,,1
+Omen of the Liege	Omens	Art/2DItems/Currency/Omens/OmenOnAbyssGuarenteedLichTypeMod2	1	1	,1,,,,,,,,,,,,,,,,,,,,,,,,,1,
+Greater Essence of Thawing	Essences	Art/2DItems/Currency/Essence/GreaterColdResistanceEssence	1	1	,,,,,,23,,1,,,,,,,,,,5,,,,,,1,,,
+Uncut Skill Gem (Level 3)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	0.3333	1	,,,,,,,,,,,,,,,,,,,,,,,,0.3333,,,
+Uncut Skill Gem (Level 2)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	0.5	1	,,,,,,,,,,,,,,,,,,,,,,,,0.5,,,
+Essence of the Body	Essences	Art/2DItems/Currency/Essence/LifeEssence	1	1	,,,,,,,,,,,,,,,,,,,,,,,,1,,,
+Robust Rune	Runes	Art/2DItems/Currency/Runes/StrengthRune	1	1	,,,,,,,,,,,,,,,,,,,,,,,,,,1,
+Xibaqua's Rending	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/LineageXibaqua	1	1	,,,,,,,,,,,,,,,,,,,,,,,,,,,1
+Essence of Abrasion	Essences	Art/2DItems/Currency/Essence/PhysicalEssence	1	0	12,,,,,,,,8,,,3,,,,,3,3,1,1,1,,,,,,,
+Greater Essence of the Body	Essences	Art/2DItems/Currency/Essence/GreaterLifeEssence	1	0	3,,,7,,,,,,,,7,,,,,,,1,,5,,,,,,,
+Uncut Spirit Gem (Level 15)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	320	0	,1,,,,,,2,1,,,,,,,1,,320,,,,,,,,,,
+Soul Core of Puhuarte	Soul cores	Art/2DItems/Currency/SoulCores/GreaterSoulCoreFire	0.875	0	,,,,,,,,,,,,,,,,46.93,,,0.875,,,,,,,,
+Uncut Support Gem (Level 2)	Uncut gems	Art/2DItems/Gems/UncutSupportGem	3	0	1,1,,1,1,,,,,0.2,0.3333,,0.5,,2,0.5,,,3,4,,,,,,,,
+Greater Orb of Augmentation	Orbs	Art/2DItems/Currency/CurrencyAddModToMagic	0.5	0	,,0.25,,,,,,,,0.1429,0.1429,,,,,,,0.5,,,,,,,,,
+Greater Essence of Enhancement	Essences	Art/2DItems/Currency/Essence/GreaterDefencesEssence	8	0	,,,,,,,,8,,8,8,,8,5,,1,10,,,,,8,8,,,,
+Greater Rebirth Rune	Runes	Art/2DItems/Currency/Runes/LifeRecoveryRuneTier2	3	0	,,,,,,,,,,,,,,,2,,,,3,,,,,,,,
+Uncut Skill Gem (Level 12)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	1	0	0.5,,,,,0.5,,,,,,,0.5833,,,,1,,,,,46,,,,,,
+Greater Essence of Opulence	Essences	Art/2DItems/Currency/Essence/GreaterRarityResistanceEssence	1	0	,,,1,,1,,,1,,,3,3,,,,,,1,,,,,,,,,
+Oisín's Oath	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/WalkeroftheWilds	50	0	,,,,,,,,,,,,5,,,,,,,,,,,50,,,,
+Orb of Transmutation	Orbs	Art/2DItems/Currency/CurrencyUpgradeToMagic	0.01667	0	0.03333,,,0.04,0.03846,0.03846,,,,,,0.01333,0.01333,0.03333,,,0.01667,0.01667,,0.01,,,,,,,,
+Uncut Skill Gem (Level 5)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	1	0	0.25,,,,,,,,,,,,,,,,,,,,,,,1,,,,
+Greater Essence of Sorcery	Essences	Art/2DItems/Currency/Essence/GreaterCasterEssence	0.5	0	,,,0.3333,,,,,0.4,,,2,,,,,,,,,,,,0.5,,,,
+Diluted Liquid Greed	Emotions	Art/2DItems/Currency/DistilledEmotions/DilutedDistilledGreed	15	0	2,,,10,,,,,,,,,,,3,,,,,,,15,,,,,,
+Greater Essence of Ice	Essences	Art/2DItems/Currency/Essence/GreaterColdEssence	1	0	,,,,,,,,7,,,,,,,,1,,6,,,,,,,,,
+Uncut Spirit Gem (Level 7)	Uncut gems	Art/2DItems/Gems/UncutSkillGemBuff	0.5	0	,,,,,,,,,,,,,,,,0.5,,,,,,5,,,,,
+Lesser Iron Rune	Runes	Art/2DItems/Currency/Runes/EnhanceRuneTier1	1	0	,,,1,0.8462,,,,,,,,,,,,,,1,,,,,1,,,,
+Xoph's Catalyst	Catalysts	Art/2DItems/Currency/Breach/BreachCatalystFire	3	0	4,,,3,,,,,3,,,,,,,,,3,,3,,,,,,,,
+Exceptional Verisium	Verisium	Art/2DItems/Currency/Expedition2/PerfectVerisium	10	0	,,5,,,,,,3.333,,,,,,,,,,,,,10,,,,,,
+Lesser Essence of Abrasion	Essences	Art/2DItems/Currency/Essence/PhysicalEssenceLesser	1	0	,,,,,,1,,,,,,,,,1,,1,,,,,,,,,,
+Rune of the Prism	Runes	Art/2DItems/Currency/Expedition2/EarlyMythicRune8	3	0	,,,,,,,,5,,4,,,,,,,,,,,3,,,,,,
+Body Rune	Runes	Art/2DItems/Currency/Runes/LifeRune	1	0	,,,,,,,,,,,,,,,,,,,,,,1,,,,,
+Ancient Collarbone	Abyss bones	Art/2DItems/Currency/Abyss/AncientClavicle	140.8	0	,,,,,,,,,,,,,,,142.4,140.8,,,174,,,,,,,,
+Glacial Rune	Runes	Art/2DItems/Currency/Runes/ColdRune	1	0	,,2,,,,,,,,,,,,,1,,,1,1,,,,,,,,
+Wolf Idol	Idols	Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableWolf	1	0	4,,4,,,,,,,,,,,,,,,,,1,,,,,,,,
+Perfect Exalted Orb	Orbs	Art/2DItems/Currency/CurrencyAddModToRare	6	0	,,45.5,50.22,,,,,,,,,,,,,,,,,,,,6,,,,
+Courtesan Mannan's Rune of Cruelty	Runes	Art/2DItems/Currency/Runes/NewRune11	50	0	,,10,,,,,,,,,,,,,,,,,,,,50,,,,,
+Omen of Dextral Crystallisation	Omens	Art/2DItems/Currency/Omens/OmenOnPerfectEssenceSuffix	230	0	,,52,,,,,,,,,,,,,,,,,,,230,,,,,,
+Ancient Jawbone	Abyss bones	Art/2DItems/Currency/Abyss/AncientJawbone	239	0	,,,130,70.64,,,,,,,,,,,,,,239,,,,,,,,,
+Amanamu's Tithe	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/LineageAmanamu	297.5	0	,,,,,23.75,,,,,,,,,,,297.5,,,,,,,,,,,
+Adept Rune	Runes	Art/2DItems/Currency/Runes/DexRune	2	0	,,,,,,,,2,,,,,,,,,,,,2,,,,,,,
+Ancient Rib	Abyss bones	Art/2DItems/Currency/Abyss/AncientRibs	126	0	,,,,,,,,,66,,,,,75.71,,,126,,,,,,,,,,
+Soul Core of Ticaba	Soul cores	Art/2DItems/Currency/SoulCores/GreaterSoulCoreCrit	35	0	,,,,,,,,,,2,,,,,,,,,,,35,,,,,,
+Sibilant Catalyst	Catalysts	Art/2DItems/Currency/Breach/BreachCatalystCaster	20	0	,,,,,,,,,,,,,,1,,,,,,20,,,,,,,
+Idol of Sirrius	Idols	Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableWolfSpecial	59.5	0	,,,,,,,,,,,,,,,,59.5,,,,,,,,,,,
+Uncut Skill Gem (Level 4)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	0.25	0	,,,,,,,,,,,,,,,,0.25,,,,,,,,,,,
+Arjun's Medal	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/AmmoConservation	5	0	,,,,,,,,,,,,,,,,10,,,,,,,5,,,,
+Olroth's Crest of the Sun	Verisium	Art/2DItems/Currency/Expedition2/OlrothCrest	115	0	,,,,,,,,,,,,,,,,,115,,,,,,,,,,
+Essence of Alacrity	Essences	Art/2DItems/Currency/Essence/SpeedCasterEssence	1	0	,,,,,,,,,,,,,,,,,1,,,,,,,,,,
+Essence of Opulence	Essences	Art/2DItems/Currency/Essence/RarityResistanceEssence	5	0	,,,,,,,,,,,,,,,,,,5,,,,,,,,,
+Uhtred's Saga	Omens	Art/2DItems/Currency/Expedition2/SpecialExpeditionPage4	12.31	0	,,,,,,,,,,,,,,,,,,12.31,,,,,,,,,
+Kaom's Madness	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/LineageKaom	297	0	,,,,,,,,,,,,,,,,,,297,,,,,,,,,
+Stoat Idol	Idols	Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableStoat	237.6	0	,,,,,,,,,,,,,,,,,,237.6,,,,,,,,,
+Perfect Essence of Sorcery	Essences	Art/2DItems/Currency/Essence/CasterEssencePerfect	239	0	,,,,,,,,,,,,,,,,,,239,,,,,,,,,
+Artificer's Shard	Orbs	Art/2DItems/Currency/CurrencyAddEquipmentSocketShard	1	0	,,,,,,,,,,,,,,,,,,1,,,,,,,,,
+Rune of Foundations	Runes	Art/2DItems/Currency/Expedition2/EarlyMythicRune7	1	0	,,,,,,,,,,,,,,,,,,1,,,,,,,,,
+Transcendent Alloy	Verisium	Art/2DItems/Currency/Expedition2/Alloy5	306.2	0	,,,,,,,,,,,,,,,,,,306.2,,,,,,,,,
+Greater Essence of Command	Essences	Art/2DItems/Currency/Essence/GreaterAllyEssence	2	0	,,,,,,,,,,,,,,,,,,2,,,,,,,,,
+Neural Catalyst	Catalysts	Art/2DItems/Currency/Breach/BreachCatalystMana	3	0	,,,,,,,,,,,,,,,,,,,3,,,,,,,,
+Uncut Skill Gem (Level 8)	Uncut gems	Art/2DItems/Gems/UncutSkillGem	1	0	,,,,,,,,,,,,,,,,,,,1,,,,,,,,
+Stag Idol	Idols	Art/2DItems/Currency/TormentedSpiritSocketables/AzmeriSocketableStag	0.5	0	,,,,,,,,,,,,,,,,,,,,0.5,,,,,,,
+Zerphi's Infamy	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/ZerphisLegacy	337.5	0	,,,,,,,,,,,,,,,,,,,,337.5,,,,,,,
+Kurgal's Leash	Lineage gems	Art/2DItems/Gems/New/NewSupport/Lineage/AbyssKurgal	1	0	,,,,,,,,,,,,,,,,,,,,1,,,,,,,
+Lesser Storm Rune	Runes	Art/2DItems/Currency/Runes/LightningRuneTier1	0.75	0	,,,,,,,,,,,,,,,,,,,,0.75,,1,,,,,
+Lesser Inspiration Rune	Runes	Art/2DItems/Currency/Runes/ManaRecoveryRuneTier1	0.6667	0	,,,,,,,,,,,,,,,,,,,,1,,,0.6667,,,,
+Fracturing Orb	Orbs	Art/2DItems/Currency/FracturingOrb	139.3	0	,,,,,,,,,,,,,,,,,,,,,139.3,,,,,,
+Essence of Battle	Essences	Art/2DItems/Currency/Essence/AttackEssence	5	0	,,,,,,,,,,,,,,,,,,,,,5,,,,,,
+Vorana's Saga	Omens	Art/2DItems/Currency/Expedition2/SpecialExpeditionPage2	19	0	,,,,,,,,,,,,,,,,,,,,,19,24,,,,,
+Soul Core of Cholotl	Soul cores	Art/2DItems/Currency/SoulCores/GreaterSoulCoreDex	20	0	,,,,,,,,,,,,,,,,,,,,,,,20,,,,
+Astrid's Creativity	Runes	Art/2DItems/Currency/Expedition2/GameWarpRune1	322.5	0	,,,,,,,,,,,,,,,,,,,,,,,322.5,,,,
+Lesser Essence of Command	Essences	Art/2DItems/Currency/Essence/AllyEssenceLesser	0.5	0	,,,,,,,,,,,,,,,,,,,,,,,0.5,,,,
+Thaumaturgic Flux (Level 15)	Verisium	Art/2DItems/Currency/Expedition2/ExpeditionGemCurrency	2	0	,,,,,,,,,,,,,,,,,,,,,,,2,,,,
+Idol of the Martyr	Idols	Art/2DItems/Currency/TormentedSpiritSocketables/RitualCorruptedIdol2	5	0	,,,,,,,,,,,,,,,,,,,,,,,5,,,,
+Quipolatl's Soul Core of Flow	Soul cores	Art/2DItems/Currency/SoulCores/NewSoulCoreTimeCooldown	20	0	,,,,,,,,,,,,,,,,,,,,,,,20,,,,
